@@ -1,0 +1,2583 @@
+<!doctype html>
+<html lang="es-AR" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Desarrollamos software a medida, sistemas web, aplicaciones móviles e integraciones para optimizar procesos y acompañar el crecimiento de cada empresa."
+		/>
+		<meta name="theme-color" content="#09182C" />
+		<title>Arka Digital | Desarrollo de software a medida</title>
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Arka Digital" />
+		<meta
+			property="og:title"
+			content="Arka Digital | Desarrollo de software a medida"
+		/>
+		<meta
+			property="og:description"
+			content="Desarrollamos software a medida, sistemas web, aplicaciones móviles e integraciones para optimizar procesos y acompañar el crecimiento de cada empresa."
+		/>
+		<meta property="og:locale" content="es_AR" />
+		<meta name="twitter:card" content="summary" />
+		<meta
+			name="twitter:title"
+			content="Arka Digital | Desarrollo de software a medida"
+		/>
+		<meta
+			name="twitter:description"
+			content="Desarrollamos software a medida, sistemas web, aplicaciones móviles e integraciones para optimizar procesos y acompañar el crecimiento de cada empresa."
+		/>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Organization",
+				"name": "Arka Digital",
+				"email": "contacto.arkadigital@gmail.com",
+				"description": "Desarrollo de software a medida, sistemas web, aplicaciones móviles e integraciones.",
+				"contactPoint": {
+					"@type": "ContactPoint",
+					"contactType": "sales",
+					"email": "contacto.arkadigital@gmail.com",
+					"availableLanguage": ["Spanish", "English"]
+				}
+			}
+		</script>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Space+Grotesk:wght@600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="icon" href="./arka-digital.ico" type="image/x-icon" />
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css"
+		/>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							arka: {
+								blue: "#082955",
+								dark: "#09182C",
+								turquoise: "#67D7B1",
+								turquoiseDark: "#77C6A7",
+							},
+						},
+						fontFamily: {
+							sans: ["Inter", "sans-serif"],
+							display: ["Space Grotesk", "sans-serif"],
+						},
+					},
+				},
+			};
+		</script>
+		<style>
+			::-webkit-scrollbar {
+				width: 8px;
+			}
+			::-webkit-scrollbar-track {
+				background: #09182c;
+			}
+			::-webkit-scrollbar-thumb {
+				background: #082955;
+				border-radius: 4px;
+			}
+			::-webkit-scrollbar-thumb:hover {
+				background: #67d7b1;
+			}
+
+			.full-section {
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				padding-top: 5.5rem;
+				padding-bottom: 3rem;
+				scroll-margin-top: 5rem;
+			}
+
+			.bg-tech-grid {
+				background-image:
+					linear-gradient(
+						to right,
+						rgba(103, 215, 177, 0.05) 1px,
+						transparent 1px
+					),
+					linear-gradient(
+						to bottom,
+						rgba(103, 215, 177, 0.05) 1px,
+						transparent 1px
+					);
+				background-size: 48px 48px;
+			}
+
+			.fade-up {
+				opacity: 0;
+				transform: translateY(24px);
+				transition:
+					opacity 0.7s ease-out,
+					transform 0.7s ease-out;
+			}
+			.fade-up.visible {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		</style>
+	</head>
+	<body
+		class="bg-white text-arka-dark font-sans antialiased selection:bg-arka-turquoise selection:text-arka-dark"
+	>
+		<!-- HEADER FIJO -->
+		<header
+			id="navbar"
+			class="fixed top-0 left-0 right-0 z-50 bg-arka-dark/95 backdrop-blur-md border-b border-white/10 transition-all duration-300"
+		>
+			<div
+				class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between"
+			>
+				<!-- Logo + Marca -->
+				<a href="#inicio" class="flex items-center gap-3.5 group">
+					<div
+						class="w-11 h-11 rounded-xl bg-white flex items-center justify-center p-1.5 shadow-sm group-hover:scale-105 transition-transform"
+					>
+						<img
+							src="./arka-digital.svg"
+							alt="Arka Digital Isotipo"
+							class="w-full h-full object-contain"
+						/>
+					</div>
+					<span
+						class="font-display font-bold text-xl lg:text-2xl tracking-tight text-white"
+					>
+						ARKA <span class="text-arka-turquoise">DIGITAL</span>
+					</span>
+				</a>
+
+				<!-- Navegación Desktop -->
+				<nav
+					class="hidden md:flex items-center gap-8 text-sm lg:text-base font-medium text-white/80"
+				>
+					<a
+						href="#servicios"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_services"
+						>Servicios</a
+					>
+					<a
+						href="#proyectos"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_projects"
+						>Proyectos</a
+					>
+					<a
+						href="#metodologia"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_methodology"
+						>Metodología Ágil</a
+					>
+					<a
+						href="#nosotros"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_about"
+						>Nosotros</a
+					>
+					<a
+						href="#conocenos"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_know_us"
+						>Conocenos</a
+					>
+					<a
+						href="#contacto"
+						class="nav-link hover:text-arka-turquoise transition-colors"
+						data-i18n="nav_contact"
+						>Contacto</a
+					>
+				</nav>
+
+				<!-- Acciones: Selector de Idioma + CTA + Menú Mobile -->
+				<div class="flex items-center gap-3">
+					<button
+						id="lang-toggle"
+						type="button"
+						aria-label="Cambiar idioma"
+						class="flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-arka-turquoise/40 bg-arka-blue/50 text-white text-xs lg:text-sm font-semibold hover:bg-arka-turquoise hover:text-arka-dark transition-all cursor-pointer"
+					>
+						<span
+							class="mdi mdi-web text-md"
+							aria-hidden="true"
+						></span>
+						<span id="lang-label">EN</span>
+					</button>
+
+					<a
+						href="#contacto"
+						class="hidden sm:inline-flex items-center px-5 py-2 rounded-full bg-arka-turquoise text-arka-dark font-semibold text-sm hover:bg-arka-turquoiseDark transition-colors"
+						data-i18n="nav_cta"
+					>
+						Hablemos
+					</a>
+
+					<!-- Botón Hamburguesa Mobile -->
+					<button
+						id="mobile-menu-btn"
+						class="md:hidden p-2 text-white hover:text-arka-turquoise"
+						aria-label="Menú"
+					>
+						<span
+							class="mdi mdi-menu text-2xl"
+							aria-hidden="true"
+						></span>
+					</button>
+				</div>
+			</div>
+
+			<!-- Menú Desplegable Mobile -->
+			<div
+				id="mobile-menu"
+				class="hidden md:hidden bg-arka-dark border-t border-white/10 px-6 py-5 space-y-4"
+			>
+				<a
+					href="#servicios"
+					onclick="closeMobileMenu()"
+					class="block text-white/90 hover:text-arka-turquoise font-medium"
+					data-i18n="nav_services"
+					>Servicios</a
+				>
+				<a
+					href="#proyectos"
+					onclick="closeMobileMenu()"
+					class="block text-white/90 hover:text-arka-turquoise font-medium"
+					data-i18n="nav_projects"
+					>Proyectos</a
+				>
+				<a
+					href="#metodologia"
+					onclick="closeMobileMenu()"
+					class="block text-white/90 hover:text-arka-turquoise font-medium"
+					data-i18n="nav_methodology"
+					>Metodología Ágil</a
+				>
+				<a
+					href="#nosotros"
+					onclick="closeMobileMenu()"
+					class="block text-white/90 hover:text-arka-turquoise font-medium"
+					data-i18n="nav_about"
+					>Nosotros</a
+				>
+				<a
+					href="#conocenos"
+					onclick="closeMobileMenu()"
+					class="block text-white/90 hover:text-arka-turquoise font-medium"
+					data-i18n="nav_know_us"
+					>Conocenos</a
+				>
+				<a
+					href="#contacto"
+					onclick="closeMobileMenu()"
+					class="block text-arka-turquoise font-semibold"
+					data-i18n="nav_contact"
+					>Contacto</a
+				>
+			</div>
+		</header>
+
+		<!-- =========================================================
+			VISTA PRINCIPAL: LANDING PAGE (HOME)
+			========================================================= -->
+		<main id="home-view">
+			<!-- SECCIÓN 1: HERO (100vh) -->
+			<section
+				id="inicio"
+				class="full-section bg-arka-dark bg-tech-grid text-white relative overflow-hidden"
+			>
+				<div
+					class="absolute -top-32 -right-32 w-96 h-96 bg-arka-turquoise/15 rounded-full blur-3xl pointer-events-none"
+				></div>
+				<div
+					class="absolute -bottom-32 -left-32 w-96 h-96 bg-arka-blue/60 rounded-full blur-3xl pointer-events-none"
+				></div>
+
+				<div
+					class="max-w-7xl mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-12 gap-12 items-center relative z-10"
+				>
+					<div class="lg:col-span-7 space-y-7 fade-up">
+						<div
+							class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-arka-blue/80 border border-arka-turquoise/30 text-arka-turquoise text-xs lg:text-sm font-medium"
+						>
+							<span
+								class="w-2 h-2 rounded-full bg-arka-turquoise animate-pulse"
+							></span>
+							<span data-i18n="hero_badge"
+								>Software Factory & Diseño Digital</span
+							>
+						</div>
+
+						<h1
+							class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight"
+							data-i18n="hero_title"
+						>
+							Desarrollo de software a medida para empresas
+						</h1>
+
+						<p
+							class="text-white/75 text-lg lg:text-xl max-w-2xl leading-relaxed"
+							data-i18n="hero_subtitle"
+						>
+							Desarrollamos sistemas web, aplicaciones móviles e
+							integraciones a medida para optimizar procesos y
+							acompañar el crecimiento de cada empresa.
+						</p>
+
+						<div class="flex flex-wrap items-center gap-4 pt-2">
+							<a
+								href="#proyectos"
+								class="px-7 py-3.5 rounded-full bg-arka-turquoise text-arka-dark font-bold text-sm lg:text-base hover:bg-arka-turquoiseDark transition-all shadow-lg shadow-arka-turquoise/20"
+								data-i18n="hero_btn_projects"
+							>
+								Explorar proyectos
+							</a>
+							<a
+								href="#conocenos"
+								class="px-7 py-3.5 rounded-full border border-white/25 text-white font-semibold text-sm lg:text-base hover:border-arka-turquoise hover:text-arka-turquoise transition-all"
+								data-i18n="hero_btn_know_us"
+							>
+								Conocenos
+							</a>
+						</div>
+					</div>
+
+					<div class="lg:col-span-5 fade-up">
+						<div
+							class="bg-arka-blue/40 border border-white/10 rounded-3xl p-7 lg:p-8 backdrop-blur-sm space-y-6"
+						>
+							<div
+								class="flex items-center justify-between border-b border-white/10 pb-4"
+							>
+								<div class="flex items-center gap-2">
+									<span
+										class="w-3 h-3 rounded-full bg-arka-turquoise"
+									></span>
+									<span
+										class="w-3 h-3 rounded-full bg-arka-turquoiseDark/60"
+									></span>
+									<span
+										class="w-3 h-3 rounded-full bg-white/20"
+									></span>
+								</div>
+								<span
+									class="text-xs font-mono text-arka-turquoise"
+									>arka-core // v2.6</span
+								>
+							</div>
+
+							<div class="space-y-4">
+								<div
+									class="p-4 rounded-2xl bg-arka-dark/70 border border-white/5 flex items-center justify-between"
+								>
+									<div>
+										<p
+											class="text-xs text-white/50 uppercase tracking-wider"
+											data-i18n="hero_card_1_lbl"
+										>
+											Arquitectura
+										</p>
+										<p
+											class="font-semibold text-white mt-0.5"
+											data-i18n="hero_card_1_val"
+										>
+											Web, Mobile & APIs Escalables
+										</p>
+									</div>
+									<span
+										class="text-arka-turquoise font-mono text-sm"
+										>100%</span
+									>
+								</div>
+
+								<div
+									class="p-4 rounded-2xl bg-arka-dark/70 border border-white/5 flex items-center justify-between"
+								>
+									<div>
+										<p
+											class="text-xs text-white/50 uppercase tracking-wider"
+											data-i18n="hero_card_2_lbl"
+										>
+											Enfoque
+										</p>
+										<p
+											class="font-semibold text-white mt-0.5"
+											data-i18n="hero_card_2_val"
+										>
+											UX/UI Centrado en el Usuario
+										</p>
+									</div>
+									<span
+										class="text-arka-turquoise font-mono text-sm"
+										>Agile</span
+									>
+								</div>
+
+								<div
+									class="p-4 rounded-2xl bg-arka-dark/70 border border-white/5 flex items-center justify-between"
+								>
+									<div>
+										<p
+											class="text-xs text-white/50 uppercase tracking-wider"
+											data-i18n="hero_card_3_lbl"
+										>
+											Acompañamiento
+										</p>
+										<p
+											class="font-semibold text-white mt-0.5"
+											data-i18n="hero_card_3_val"
+										>
+											Soporte y Evolución Continua
+										</p>
+									</div>
+									<span
+										class="text-arka-turquoise font-mono text-sm"
+										>24/7</span
+									>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 2: PROPUESTA DE VALOR / FOCO (100vh) -->
+			<section id="foco" class="full-section bg-white text-arka-dark">
+				<div
+					class="max-w-7xl mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-12 gap-12 items-center"
+				>
+					<div class="lg:col-span-5 space-y-6 fade-up">
+						<span
+							class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+							data-i18n="focus_tag"
+						>
+							Nuestro diferencial
+						</span>
+						<h2
+							class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-arka-dark leading-tight"
+							data-i18n="focus_title"
+						>
+							Nuestro foco está en crear soluciones y acompañar
+						</h2>
+						<p
+							class="text-slate-600 text-base lg:text-lg leading-relaxed"
+							data-i18n="focus_desc"
+						>
+							Acompañamos a cada cliente desde la idea inicial
+							hasta la implementación. Trabajamos en colaboración,
+							ofreciendo desarrollo, soporte y mantenimiento para
+							que cada solución evolucione junto a su negocio.
+						</p>
+					</div>
+
+					<div
+						class="lg:col-span-7 grid sm:grid-cols-2 gap-6 fade-up"
+					>
+						<div
+							class="p-7 rounded-3xl border border-slate-200 bg-slate-50/70 hover:border-arka-turquoise hover:shadow-xl hover:shadow-arka-blue/5 transition-all group"
+						>
+							<div
+								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
+							>
+								<span
+									class="mdi mdi-cog-outline text-3xl"
+									aria-hidden="true"
+								></span>
+							</div>
+							<h3
+								class="font-display font-bold text-xl text-arka-dark mb-2"
+								data-i18n="pillar_1_title"
+							>
+								Optimización de procesos internos
+							</h3>
+							<p
+								class="text-slate-600 text-sm leading-relaxed"
+								data-i18n="pillar_1_desc"
+							>
+								Digitalizamos flujos operativos complejos para
+								lograr trazabilidad y control en tiempo real.
+							</p>
+						</div>
+
+						<div
+							class="p-7 rounded-3xl border border-slate-200 bg-slate-50/70 hover:border-arka-turquoise hover:shadow-xl hover:shadow-arka-blue/5 transition-all group"
+						>
+							<div
+								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
+							>
+								<span
+									class="mdi mdi-sync text-3xl"
+									aria-hidden="true"
+								></span>
+							</div>
+							<h3
+								class="font-display font-bold text-xl text-arka-dark mb-2"
+								data-i18n="pillar_2_title"
+							>
+								Disminución de trabajo repetitivo
+							</h3>
+							<p
+								class="text-slate-600 text-sm leading-relaxed"
+								data-i18n="pillar_2_desc"
+							>
+								Automatizamos tareas manuales para reducir
+								errores operativos y liberar tiempo estratégico.
+							</p>
+						</div>
+
+						<div
+							class="p-7 rounded-3xl border border-slate-200 bg-slate-50/70 hover:border-arka-turquoise hover:shadow-xl hover:shadow-arka-blue/5 transition-all group"
+						>
+							<div
+								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
+							>
+								<span
+									class="mdi mdi-flash-outline text-3xl"
+									aria-hidden="true"
+								></span>
+							</div>
+							<h3
+								class="font-display font-bold text-xl text-arka-dark mb-2"
+								data-i18n="pillar_3_title"
+							>
+								Mayor velocidad de respuesta al cliente
+							</h3>
+							<p
+								class="text-slate-600 text-sm leading-relaxed"
+								data-i18n="pillar_3_desc"
+							>
+								Herramientas ágiles e integradas que aceleran la
+								atención comercial y la entrega de servicio.
+							</p>
+						</div>
+
+						<div
+							class="p-7 rounded-3xl border border-slate-200 bg-slate-50/70 hover:border-arka-turquoise hover:shadow-xl hover:shadow-arka-blue/5 transition-all group"
+						>
+							<div
+								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
+							>
+								<span
+									class="mdi mdi-currency-usd text-3xl"
+									aria-hidden="true"
+								></span>
+							</div>
+							<h3
+								class="font-display font-bold text-xl text-arka-dark mb-2"
+								data-i18n="pillar_4_title"
+							>
+								Ahorro de costos operativos
+							</h3>
+							<p
+								class="text-slate-600 text-sm leading-relaxed"
+								data-i18n="pillar_4_desc"
+							>
+								Arquitecturas eficientes y escalables que
+								maximizan el retorno sobre la inversión
+								tecnológica.
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 3: SERVICIOS & SOLUCIONES (100vh) -->
+			<section
+				id="servicios"
+				class="full-section bg-slate-50 text-arka-dark border-y border-slate-200/70"
+			>
+				<div class="max-w-7xl mx-auto px-6 lg:px-10 w-full space-y-12">
+					<div
+						class="text-center max-w-3xl mx-auto space-y-4 fade-up"
+					>
+						<span
+							class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+							data-i18n="services_tag"
+						>
+							Qué hacemos
+						</span>
+						<h2
+							class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-arka-dark"
+							data-i18n="services_title"
+						>
+							Soluciones tecnológicas para el crecimiento
+						</h2>
+						<p
+							class="text-slate-600 text-base lg:text-lg"
+							data-i18n="services_subtitle"
+						>
+							Desarrollamos software a medida para empresas,
+							comercios y emprendedores. Definimos el alcance
+							según los procesos y objetivos de cada proyecto.
+						</p>
+					</div>
+
+					<div
+						class="grid md:grid-cols-2 xl:grid-cols-4 gap-8 fade-up"
+					>
+						<div
+							class="bg-white rounded-3xl p-8 border border-slate-200/90 flex flex-col justify-between hover:-translate-y-1.5 hover:border-arka-turquoise hover:shadow-2xl hover:shadow-arka-blue/10 transition-all"
+						>
+							<div>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-blue text-arka-turquoise flex items-center justify-center mb-6"
+								>
+									<span
+										class="mdi mdi-console text-2xl"
+										aria-hidden="true"
+									></span>
+								</div>
+								<h3
+									class="font-display text-2xl font-bold text-arka-dark mb-3"
+									data-i18n="srv_1_title"
+								>
+									APIs e integración
+								</h3>
+								<p
+									class="text-slate-600 text-base leading-relaxed mb-8"
+									data-i18n="srv_1_desc"
+								>
+									Integramos APIs REST y servicios para
+									conectar sistemas, intercambiar información
+									y automatizar flujos de trabajo. Podemos
+									integrar pasarelas de pago y facturación
+									electrónica.
+								</p>
+							</div>
+							<a
+								href="#contacto"
+								class="inline-flex items-center justify-between w-full px-6 py-3 rounded-full bg-arka-dark text-white font-medium text-sm hover:bg-arka-blue transition-colors group"
+							>
+								<span data-i18n="btn_more"
+									>Consultar servicio</span
+								>
+								<span
+									class="text-arka-turquoise group-hover:translate-x-1 transition-transform"
+									>&rarr;</span
+								>
+							</a>
+						</div>
+
+						<div
+							class="bg-white rounded-3xl p-8 border border-slate-200/90 flex flex-col justify-between hover:-translate-y-1.5 hover:border-arka-turquoise hover:shadow-2xl hover:shadow-arka-blue/10 transition-all"
+						>
+							<div>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-blue text-arka-turquoise flex items-center justify-center mb-6"
+								>
+									<span
+										class="mdi mdi-web text-2xl"
+										aria-hidden="true"
+									></span>
+								</div>
+								<h3
+									class="font-display text-2xl font-bold text-arka-dark mb-3"
+									data-i18n="srv_2_title"
+								>
+									Sistemas web
+								</h3>
+								<p
+									class="text-slate-600 text-base leading-relaxed mb-8"
+									data-i18n="srv_2_desc"
+								>
+									Desarrollamos plataformas accesibles desde
+									el navegador, como sistemas de gestión
+									(ERP/CRM), portales SaaS, herramientas
+									administrativas y tiendas de comercio
+									electrónico.
+								</p>
+							</div>
+							<a
+								href="#contacto"
+								class="inline-flex items-center justify-between w-full px-6 py-3 rounded-full bg-arka-dark text-white font-medium text-sm hover:bg-arka-blue transition-colors group"
+							>
+								<span data-i18n="btn_more"
+									>Consultar servicio</span
+								>
+								<span
+									class="text-arka-turquoise group-hover:translate-x-1 transition-transform"
+									>&rarr;</span
+								>
+							</a>
+						</div>
+
+						<div
+							class="bg-white rounded-3xl p-8 border border-slate-200/90 flex flex-col justify-between hover:-translate-y-1.5 hover:border-arka-turquoise hover:shadow-2xl hover:shadow-arka-blue/10 transition-all"
+						>
+							<div>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-blue text-arka-turquoise flex items-center justify-center mb-6"
+								>
+									<span
+										class="mdi mdi-cellphone text-2xl"
+										aria-hidden="true"
+									></span>
+								</div>
+								<h3
+									class="font-display text-2xl font-bold text-arka-dark mb-3"
+									data-i18n="srv_3_title"
+								>
+									Apps móviles
+								</h3>
+								<p
+									class="text-slate-600 text-base leading-relaxed mb-8"
+									data-i18n="srv_3_desc"
+								>
+									Creamos aplicaciones nativas y
+									multiplataforma para Android e iOS,
+									incluidas soluciones para equipos de campo,
+									logística, catálogos y toma de pedidos.
+								</p>
+							</div>
+							<a
+								href="#contacto"
+								class="inline-flex items-center justify-between w-full px-6 py-3 rounded-full bg-arka-dark text-white font-medium text-sm hover:bg-arka-blue transition-colors group"
+							>
+								<span data-i18n="btn_more"
+									>Consultar servicio</span
+								>
+								<span
+									class="text-arka-turquoise group-hover:translate-x-1 transition-transform"
+									>&rarr;</span
+								>
+							</a>
+						</div>
+
+						<div
+							class="bg-white rounded-3xl p-8 border border-slate-200/90 flex flex-col justify-between hover:-translate-y-1.5 hover:border-arka-turquoise hover:shadow-2xl hover:shadow-arka-blue/10 transition-all"
+						>
+							<div>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-blue text-arka-turquoise flex items-center justify-center mb-6"
+								>
+									<span
+										class="mdi mdi-pencil-ruler text-2xl"
+										aria-hidden="true"
+									></span>
+								</div>
+								<h3
+									class="font-display text-2xl font-bold text-arka-dark mb-3"
+									data-i18n="srv_4_title"
+								>
+									Diseño UX/UI
+								</h3>
+								<p
+									class="text-slate-600 text-base leading-relaxed mb-8"
+									data-i18n="srv_4_desc"
+								>
+									Diseñamos interfaces, prototipos
+									interactivos y sistemas visuales centrados
+									en la usabilidad, la claridad y las
+									necesidades de cada producto digital.
+								</p>
+							</div>
+							<a
+								href="#contacto"
+								class="inline-flex items-center justify-between w-full px-6 py-3 rounded-full bg-arka-dark text-white font-medium text-sm hover:bg-arka-blue transition-colors group"
+							>
+								<span data-i18n="btn_more"
+									>Consultar servicio</span
+								>
+								<span
+									class="text-arka-turquoise group-hover:translate-x-1 transition-transform"
+									>&rarr;</span
+								>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="preguntas-frecuentes"
+				class="bg-white border-b border-slate-200 py-16 sm:py-20"
+			>
+				<div class="max-w-4xl mx-auto px-6 lg:px-10">
+					<div class="max-w-3xl mb-8">
+						<span
+							class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+							data-i18n="faq_tag"
+							>Respuestas claras</span
+						>
+						<h2
+							class="font-display text-3xl sm:text-4xl font-bold mt-5"
+							data-i18n="faq_title"
+						>
+							Preguntas frecuentes sobre desarrollo de software
+						</h2>
+					</div>
+					<div class="space-y-3">
+						<details
+							class="rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4"
+						>
+							<summary
+								class="cursor-pointer font-semibold text-arka-dark"
+								data-i18n="faq_1_q"
+							>
+								¿Qué tipo de software desarrolla Arka Digital?
+							</summary>
+							<p
+								class="text-slate-600 leading-relaxed mt-3"
+								data-i18n="faq_1_a"
+							>
+								Desarrollamos sistemas web, aplicaciones móviles
+								para Android e iOS, integraciones entre
+								plataformas y soluciones de diseño UX/UI. El
+								alcance se define según las necesidades de cada
+								proyecto.
+							</p>
+						</details>
+						<details
+							class="rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4"
+						>
+							<summary
+								class="cursor-pointer font-semibold text-arka-dark"
+								data-i18n="faq_2_q"
+							>
+								¿Pueden crear un sistema web a medida para mi
+								empresa?
+							</summary>
+							<p
+								class="text-slate-600 leading-relaxed mt-3"
+								data-i18n="faq_2_a"
+							>
+								Sí. El desarrollo puede incluir plataformas
+								administrativas, sistemas de gestión ERP o CRM,
+								portales SaaS y tiendas de comercio electrónico,
+								según el alcance acordado.
+							</p>
+						</details>
+						<details
+							class="rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4"
+						>
+							<summary
+								class="cursor-pointer font-semibold text-arka-dark"
+								data-i18n="faq_3_q"
+							>
+								¿Desarrollan aplicaciones móviles para Android y
+								iOS?
+							</summary>
+							<p
+								class="text-slate-600 leading-relaxed mt-3"
+								data-i18n="faq_3_a"
+							>
+								Sí. Desarrollamos aplicaciones nativas y
+								multiplataforma para Android e iOS, por ejemplo
+								para operaciones en campo, logística, catálogos
+								y gestión de pedidos.
+							</p>
+						</details>
+						<details
+							class="rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4"
+						>
+							<summary
+								class="cursor-pointer font-semibold text-arka-dark"
+								data-i18n="faq_4_q"
+							>
+								¿Pueden integrar APIs o servicios que ya
+								utilizamos?
+							</summary>
+							<p
+								class="text-slate-600 leading-relaxed mt-3"
+								data-i18n="faq_4_a"
+							>
+								Sí. El trabajo puede incluir APIs REST,
+								pasarelas de pago, facturación electrónica y
+								automatización de flujos entre sistemas y
+								servicios.
+							</p>
+						</details>
+						<details
+							class="rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4"
+						>
+							<summary
+								class="cursor-pointer font-semibold text-arka-dark"
+								data-i18n="faq_5_q"
+							>
+								¿Qué etapas puede incluir un proyecto de
+								software?
+							</summary>
+							<p
+								class="text-slate-600 leading-relaxed mt-3"
+								data-i18n="faq_5_a"
+							>
+								El proceso puede abarcar definición del alcance,
+								planificación, diseño UX/UI, desarrollo,
+								revisión, publicación y mantenimiento. Las
+								etapas se ajustan a cada proyecto.
+							</p>
+						</details>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 4: PROYECTOS REALIZADOS (100vh) -->
+			<section
+				id="proyectos"
+				class="full-section bg-white text-arka-dark"
+			>
+				<div class="max-w-7xl mx-auto px-6 lg:px-10 w-full space-y-10">
+					<div
+						class="flex flex-col md:flex-row md:items-end justify-between gap-6 fade-up"
+					>
+						<div class="space-y-3">
+							<span
+								class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+								data-i18n="proj_tag"
+							>
+								Casos de éxito & Portfolio
+							</span>
+							<h2
+								class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-arka-dark"
+								data-i18n="proj_title"
+							>
+								Nuestros proyectos
+							</h2>
+						</div>
+
+						<div class="flex flex-wrap gap-2" id="project-filters">
+							<button
+								data-filter="all"
+								class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-arka-dark text-white transition-all cursor-pointer"
+								data-i18n="filter_all"
+							>
+								Todos
+							</button>
+							<button
+								data-filter="web"
+								class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-arka-turquoise/25 transition-all cursor-pointer"
+								data-i18n="filter_web"
+							>
+								Sistemas Web
+							</button>
+							<button
+								data-filter="mobile"
+								class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-arka-turquoise/25 transition-all cursor-pointer"
+								data-i18n="filter_mobile"
+							>
+								Apps Móviles
+							</button>
+							<button
+								data-filter="api"
+								class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-arka-turquoise/25 transition-all cursor-pointer"
+								data-i18n="filter_api"
+							>
+								APIs & SaaS
+							</button>
+						</div>
+					</div>
+
+					<div
+						class="grid md:grid-cols-3 gap-7 fade-up"
+						id="projects-grid"
+					>
+						<article
+							data-category="web"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-dark via-arka-blue to-arka-dark p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										>E-Commerce & ERP</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+									>
+										Plataforma Comercial & Stock
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_1_desc"
+									>
+										Sistema integral de ventas online
+										conectado en tiempo real con inventario,
+										facturación electrónica y gestión
+										multi-sucursal.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Vue.js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Laravel API</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>MySQL</span
+										>
+									</div>
+								</div>
+							</div>
+							<div class="px-6 pb-6">
+								<a
+									href="#contacto"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_case"
+										>Solicitar demo</span
+									>
+									&rarr;
+								</a>
+							</div>
+						</article>
+
+						<article
+							data-category="mobile"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-blue via-arka-dark to-arka-blue p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoiseDark/25 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										>Mobile App</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+									>
+										Gestión de Pedidos en Campo
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_2_desc"
+									>
+										Aplicación móvil para preventistas y
+										logística con sincronización offline,
+										catálogo dinámico y trazabilidad de
+										entregas.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Flutter</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>REST API</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Push Alerts</span
+										>
+									</div>
+								</div>
+							</div>
+							<div class="px-6 pb-6">
+								<a
+									href="#contacto"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_case"
+										>Solicitar demo</span
+									>
+									&rarr;
+								</a>
+							</div>
+						</article>
+
+						<article
+							data-category="api"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-dark to-arka-blue p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										>SaaS & Automatización</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+									>
+										Ecosistema de Turnos & Catálogos
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_3_desc"
+									>
+										Arquitectura multi-tenant con reservas
+										inteligentes, notificaciones
+										automatizadas por WhatsApp e integración
+										de pasarelas de pago.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Node / PHP</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Webhooks</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Cloud</span
+										>
+									</div>
+								</div>
+							</div>
+							<div class="px-6 pb-6">
+								<a
+									href="#contacto"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_case"
+										>Solicitar demo</span
+									>
+									&rarr;
+								</a>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 5: METODOLOGÍA ÁGIL (100vh) -->
+			<section
+				id="metodologia"
+				class="full-section bg-arka-dark bg-tech-grid text-white"
+			>
+				<div class="max-w-7xl mx-auto px-6 lg:px-10 w-full space-y-10">
+					<div
+						class="text-center max-w-3xl mx-auto space-y-4 fade-up"
+					>
+						<span
+							class="text-xs font-bold uppercase tracking-widest text-arka-dark bg-arka-turquoise px-3.5 py-1.5 rounded-full"
+							data-i18n="agile_tag"
+						>
+							Proceso de trabajo
+						</span>
+						<h2
+							class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white"
+							data-i18n="agile_title"
+						>
+							Metodología Ágil
+						</h2>
+						<p
+							class="text-white/70 text-sm sm:text-base lg:text-lg leading-relaxed"
+							data-i18n="agile_subtitle"
+						>
+							Implementamos metodologías ágiles en todas las
+							etapas de desarrollo, fomentando la innovación, la
+							eficiencia y garantizando la satisfacción del
+							cliente en cada entrega.
+						</p>
+					</div>
+
+					<div
+						class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5 fade-up"
+					>
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>01</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_1"
+							>
+								Definición y alcance del proyecto
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>02</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_2"
+							>
+								Planificación
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>03</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_3"
+							>
+								Diseño UX/UI
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>04</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_4"
+							>
+								Preparación de contenido
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>05</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_5"
+							>
+								Desarrollo de código
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>06</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_6"
+							>
+								Revisión y prueba del sistema
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>07</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_7"
+							>
+								Publicación y despliegue
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>08</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_8"
+							>
+								Evaluación y optimización
+							</h3>
+						</div>
+
+						<div
+							class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-arka-turquoise/60 transition-all flex items-center gap-4"
+						>
+							<span
+								class="w-10 h-10 rounded-xl bg-arka-turquoise/15 text-arka-turquoise font-display font-bold flex items-center justify-center shrink-0"
+								>09</span
+							>
+							<h3
+								class="font-semibold text-base lg:text-lg text-white"
+								data-i18n="step_9"
+							>
+								Mantenimiento continuo
+							</h3>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 6: NOSOTROS / EQUIPO (100vh) -->
+			<section
+				id="nosotros"
+				class="full-section bg-arka-blue text-white relative overflow-hidden"
+			>
+				<div
+					class="max-w-7xl mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-12 gap-12 items-center relative z-10"
+				>
+					<div class="lg:col-span-6 space-y-6 fade-up">
+						<span
+							class="inline-block font-mono text-arka-turquoise text-base font-semibold tracking-wide"
+						>
+							#ComunidadArka
+						</span>
+						<h2
+							class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white"
+							data-i18n="team_title"
+						>
+							Nuestro equipo
+						</h2>
+						<p
+							class="text-white/85 text-base lg:text-lg leading-relaxed"
+							data-i18n="team_p1"
+						>
+							Nuestro equipo de desarrolladores y diseñadores
+							altamente capacitados utiliza las últimas
+							tecnologías para garantizar soluciones confiables,
+							escalables y seguras.
+						</p>
+						<p
+							class="text-white/75 text-base lg:text-lg leading-relaxed"
+							data-i18n="team_p2"
+						>
+							Trabajamos en estrecha colaboración con nuestros
+							clientes en cada paso del proceso, ofreciendo
+							soporte y mantenimiento continuo para que cada
+							proyecto siga funcionando a la perfección.
+						</p>
+
+						<div class="pt-3 space-y-4">
+							<p
+								class="text-arka-turquoise font-display font-bold text-xl"
+								data-i18n="team_cta_text"
+							>
+								¡Estamos listos para desarrollar tu proyecto!
+							</p>
+							<div class="flex flex-wrap gap-3">
+								<a
+									href="#conocenos"
+									class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-arka-turquoise text-arka-dark font-bold hover:bg-arka-turquoiseDark transition-all shadow-lg shadow-arka-dark/25"
+								>
+									<span data-i18n="team_btn_know"
+										>Conocenos</span
+									>
+									<span>&rarr;</span>
+								</a>
+								<a
+									href="#contacto"
+									class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-arka-turquoise/60 text-white font-semibold hover:bg-white/10 transition-all"
+								>
+									<span data-i18n="team_btn_contact"
+										>Contactar</span
+									>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<div
+						class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-4 lg:gap-5 fade-up"
+					>
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								FL
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>Flutter<br />Developer</span
+							>
+						</div>
+
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								FE
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>Frontend<br />Developer</span
+							>
+						</div>
+
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								QA
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>QA<br />Tester</span
+							>
+						</div>
+
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								UX
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>UX/UI<br />Designer</span
+							>
+						</div>
+
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								PM
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>Product<br />Manager</span
+							>
+						</div>
+
+						<div
+							class="aspect-square rounded-3xl bg-arka-dark/60 border border-white/10 p-5 flex flex-col items-center justify-center text-center hover:border-arka-turquoise hover:-translate-y-1 transition-all"
+						>
+							<div
+								class="w-12 h-12 rounded-full bg-arka-turquoise/15 text-arka-turquoise flex items-center justify-center mb-3 font-mono font-bold"
+							>
+								BE
+							</div>
+							<span
+								class="font-display font-bold text-arka-turquoise text-sm sm:text-base"
+								>Backend<br />Developer</span
+							>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 7: CONOCENOS -->
+			<section id="conocenos" class="scroll-mt-20">
+				<!-- Sub-sección A: Hero Conocenos + Foto del Equipo (100vh) -->
+				<div
+					class="full-section bg-arka-dark bg-tech-grid text-white relative overflow-hidden"
+				>
+					<div
+						class="absolute top-20 right-0 w-96 h-96 bg-arka-turquoise/10 rounded-full blur-3xl pointer-events-none"
+					></div>
+
+					<div
+						class="max-w-7xl mx-auto px-6 lg:px-10 w-full space-y-8 relative z-10"
+					>
+						<div class="grid lg:grid-cols-12 gap-12 items-center">
+							<div class="lg:col-span-6 space-y-6">
+								<span
+									class="text-xs font-bold uppercase tracking-widest text-arka-dark bg-arka-turquoise px-3.5 py-1.5 rounded-full"
+									data-i18n="about_tag"
+								>
+									Sobre Arka Digital
+								</span>
+								<h2
+									class="font-display text-4xl sm:text-5xl font-bold leading-tight text-white"
+									data-i18n="about_title"
+								>
+									Pasión por la ingeniería de software y el
+									diseño con propósito
+								</h2>
+								<p
+									class="text-white/80 text-base lg:text-lg leading-relaxed"
+									data-i18n="about_intro_1"
+								>
+									Somos un estudio de desarrollo de software y
+									diseño UX/UI nacido con la misión de acercar
+									tecnología de primer nivel a empresas,
+									comercios y emprendedores.
+								</p>
+								<p
+									class="text-white/70 text-base leading-relaxed"
+									data-i18n="about_intro_2"
+								>
+									Combinamos arquitectura sólida, interfaces
+									minimalistas y cercanía humana: no somos
+									solo proveedores de código, somos socios
+									tecnológicos comprometidos con el
+									crecimiento real de cada proyecto.
+								</p>
+
+								<!-- Métricas / Cultura -->
+								<div
+									class="grid grid-cols-3 gap-4 pt-3 border-t border-white/10"
+								>
+									<div>
+										<p
+											class="font-display text-2xl sm:text-3xl font-bold text-arka-turquoise"
+										>
+											+5
+										</p>
+										<p
+											class="text-xs text-white/60 mt-1"
+											data-i18n="stat_1"
+										>
+											Años de experiencia
+										</p>
+									</div>
+									<div>
+										<p
+											class="font-display text-2xl sm:text-3xl font-bold text-arka-turquoise"
+										>
+											100%
+										</p>
+										<p
+											class="text-xs text-white/60 mt-1"
+											data-i18n="stat_2"
+										>
+											Desarrollo a medida
+										</p>
+									</div>
+									<div>
+										<p
+											class="font-display text-2xl sm:text-3xl font-bold text-arka-turquoise"
+										>
+											UX+Dev
+										</p>
+										<p
+											class="text-xs text-white/60 mt-1"
+											data-i18n="stat_3"
+										>
+											Equipo multidisciplinario
+										</p>
+									</div>
+								</div>
+							</div>
+
+							<!-- Marco de Foto de Equipo (Reemplazable por foto real) -->
+							<div class="lg:col-span-6">
+								<div
+									class="relative rounded-3xl overflow-hidden border-2 border-arka-turquoise/40 shadow-2xl bg-arka-blue group"
+								>
+									<img
+										src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"
+										alt="Personas colaborando en un espacio de trabajo"
+										width="1200"
+										height="800"
+										loading="lazy"
+										decoding="async"
+										class="w-full h-[380px] sm:h-[440px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+									/>
+									<div
+										class="absolute inset-0 bg-gradient-to-t from-arka-dark via-arka-dark/20 to-transparent"
+									></div>
+									<div
+										class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 flex items-end justify-between"
+									>
+										<div>
+											<span
+												class="inline-block px-3 py-1 rounded-full bg-arka-turquoise text-arka-dark font-bold text-xs mb-2"
+												>#ComunidadArka</span
+											>
+											<h3
+												class="font-display text-xl sm:text-2xl font-bold text-white"
+												data-i18n="photo_caption_title"
+											>
+												Construyendo el futuro digital
+											</h3>
+											<p
+												class="text-white/75 text-xs sm:text-sm"
+												data-i18n="photo_caption_sub"
+											>
+												Diseño, arquitectura y
+												desarrollo colaborativo
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Sub-sección B: Qué es lo que hacemos en detalle (100vh) -->
+				<div class="full-section bg-white text-arka-dark">
+					<div
+						class="max-w-7xl mx-auto px-6 lg:px-10 w-full space-y-12"
+					>
+						<div class="max-w-3xl space-y-4">
+							<span
+								class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+								data-i18n="what_tag"
+							>
+								Nuestras capacidades
+							</span>
+							<h2
+								class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-arka-dark"
+								data-i18n="what_title"
+							>
+								¿Qué es lo que hacemos en Arka Digital?
+							</h2>
+							<p
+								class="text-slate-600 text-base lg:text-lg"
+								data-i18n="what_subtitle"
+							>
+								Cubrimos el ciclo completo de creación de
+								productos digitales, desde la conceptualización
+								visual hasta la infraestructura en producción.
+							</p>
+						</div>
+
+						<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+							<!-- Bloque 1 -->
+							<div
+								class="p-7 rounded-3xl bg-slate-50 border border-slate-200 hover:border-arka-turquoise transition-all space-y-4"
+							>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-dark text-arka-turquoise flex items-center justify-center font-display font-bold text-lg"
+								>
+									01
+								</div>
+								<h3
+									class="font-display text-xl font-bold text-arka-dark"
+									data-i18n="do_1_title"
+								>
+									Ingeniería Web Full-Stack
+								</h3>
+								<p
+									class="text-slate-600 text-sm leading-relaxed"
+									data-i18n="do_1_desc"
+								>
+									Desarrollamos plataformas administrativas,
+									sistemas de gestión (ERP/CRM), portales SaaS
+									y tiendas e-commerce con arquitecturas
+									limpias y seguras.
+								</p>
+							</div>
+
+							<!-- Bloque 2 -->
+							<div
+								class="p-7 rounded-3xl bg-slate-50 border border-slate-200 hover:border-arka-turquoise transition-all space-y-4"
+							>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-dark text-arka-turquoise flex items-center justify-center font-display font-bold text-lg"
+								>
+									02
+								</div>
+								<h3
+									class="font-display text-xl font-bold text-arka-dark"
+									data-i18n="do_2_title"
+								>
+									Diseño UX/UI & Branding
+								</h3>
+								<p
+									class="text-slate-600 text-sm leading-relaxed"
+									data-i18n="do_2_desc"
+								>
+									Creamos prototipos interactivos de alta
+									fidelidad, sistemas de diseño e identidad
+									visual centrados en la usabilidad y
+									conversión de cada usuario.
+								</p>
+							</div>
+
+							<!-- Bloque 3 -->
+							<div
+								class="p-7 rounded-3xl bg-slate-50 border border-slate-200 hover:border-arka-turquoise transition-all space-y-4"
+							>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-dark text-arka-turquoise flex items-center justify-center font-display font-bold text-lg"
+								>
+									03
+								</div>
+								<h3
+									class="font-display text-xl font-bold text-arka-dark"
+									data-i18n="do_3_title"
+								>
+									Aplicaciones Móviles
+								</h3>
+								<p
+									class="text-slate-600 text-sm leading-relaxed"
+									data-i18n="do_3_desc"
+								>
+									Construimos apps para Android e iOS
+									optimizadas para trabajo en campo,
+									logística, pedidos comerciales y experiencia
+									directa con clientes.
+								</p>
+							</div>
+
+							<!-- Bloque 4 -->
+							<div
+								class="p-7 rounded-3xl bg-slate-50 border border-slate-200 hover:border-arka-turquoise transition-all space-y-4"
+							>
+								<div
+									class="w-12 h-12 rounded-2xl bg-arka-dark text-arka-turquoise flex items-center justify-center font-display font-bold text-lg"
+								>
+									04
+								</div>
+								<h3
+									class="font-display text-xl font-bold text-arka-dark"
+									data-i18n="do_4_title"
+								>
+									Integraciones & Automatización
+								</h3>
+								<p
+									class="text-slate-600 text-sm leading-relaxed"
+									data-i18n="do_4_desc"
+								>
+									Conectamos sistemas mediante APIs REST,
+									pasarelas de pago, facturación electrónica,
+									bots y flujos automatizados que ahorran
+									horas operativas.
+								</p>
+							</div>
+						</div>
+
+						<!-- Banner CTA inferior dentro de Conocenos -->
+						<div
+							class="rounded-3xl bg-arka-blue p-8 sm:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6"
+						>
+							<div class="space-y-2 text-center md:text-left">
+								<h3
+									class="font-display text-2xl sm:text-3xl font-bold"
+									data-i18n="about_banner_title"
+								>
+									¿Tenés un proyecto en mente?
+								</h3>
+								<p
+									class="text-white/80 text-sm sm:text-base"
+									data-i18n="about_banner_sub"
+								>
+									Conversemos sobre cómo podemos ayudarte a
+									llevarlo a producción.
+								</p>
+							</div>
+							<a
+								href="#contacto"
+								class="px-8 py-4 rounded-full bg-arka-turquoise text-arka-dark font-bold text-sm sm:text-base hover:bg-arka-turquoiseDark transition-all shrink-0"
+							>
+								<span data-i18n="about_banner_btn"
+									>Iniciar conversación</span
+								>
+								&rarr;
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN 8: CONTACTO (100vh) -->
+			<section id="contacto" class="full-section bg-white text-arka-dark">
+				<div
+					class="max-w-7xl mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-12 gap-12 items-center"
+				>
+					<div class="lg:col-span-5 space-y-6 fade-up">
+						<span
+							class="text-xs font-bold uppercase tracking-widest text-arka-blue bg-arka-turquoise/25 px-3.5 py-1.5 rounded-full"
+							data-i18n="contact_tag"
+						>
+							Contacto
+						</span>
+						<h2
+							class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-arka-dark leading-tight"
+							data-i18n="contact_title"
+						>
+							Nuestro equipo siempre está dispuesto a ayudarte
+						</h2>
+						<p
+							class="text-slate-600 text-base lg:text-lg"
+							data-i18n="contact_subtitle"
+						>
+							Contanos sobre tu idea o desafío tecnológico y te
+							responderemos a la brevedad con una propuesta a
+							medida.
+						</p>
+
+						<div class="space-y-3 pt-2 text-sm text-slate-700">
+							<div class="flex items-center gap-3">
+								<span
+									class="w-9 h-9 rounded-full bg-arka-turquoise/20 text-arka-blue flex items-center justify-center font-bold"
+								>
+									<span
+										class="mdi mdi-email-outline text-xl"
+										aria-hidden="true"
+									></span>
+								</span>
+								<a
+									href="mailto:contacto.arkadigital@gmail.com"
+									target="_blank"
+									class="hover:text-arka-blue transition-colors"
+									>contacto.arkadigital@gmail.com</a
+								>
+							</div>
+							<div class="flex items-center gap-3">
+								<span
+									class="w-9 h-9 rounded-full bg-arka-turquoise/20 text-arka-blue flex items-center justify-center font-bold"
+								>
+									<span
+										class="mdi mdi-instagram text-xl"
+										aria-hidden="true"
+									></span>
+								</span>
+								<a
+									href="https://www.instagram.com/_arka.digital/"
+									target="_blank"
+									class="hover:text-arka-blue transition-colors"
+									>@_arka.digital</a
+								>
+							</div>
+							<div class="flex items-center gap-3">
+								<span
+									class="w-9 h-9 rounded-full bg-arka-turquoise/20 text-arka-blue flex items-center justify-center font-bold"
+								>
+									<span
+										class="mdi mdi-whatsapp text-xl"
+										aria-hidden="true"
+									></span>
+								</span>
+								<a
+									id="whatsapp-float"
+									href="https://wa.me/543843401553?text=Hola%21%20Quisiera%20hacer%20una%20consulta."
+									target="_blank"
+									class="hover:text-arka-blue transition-colors"
+								>
+									3843-401553
+								</a>
+							</div>
+							<div class="flex items-center gap-3">
+								<span
+									class="w-9 h-9 rounded-full bg-arka-turquoise/20 text-arka-blue flex items-center justify-center font-bold"
+								>
+									<span
+										class="mdi mdi-map-marker-outline text-xl"
+										aria-hidden="true"
+									></span>
+								</span>
+								<a
+									href="https://www.google.com/maps/search/?api=1&query=Ciudad+Autonoma+de+Buenos+Aires,+Argentina"
+									target="_blank"
+								>
+									Buenos Aires, Argentina
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="lg:col-span-7 fade-up">
+						<div
+							class="bg-slate-50 border border-slate-200 rounded-3xl p-7 sm:p-10 shadow-sm"
+						>
+							<div class="mb-6">
+								<h3
+									class="font-display text-2xl font-bold text-arka-dark"
+									data-i18n="form_heading"
+								>
+									¿Tenés alguna duda?
+								</h3>
+								<p
+									class="text-slate-500 text-sm mt-1"
+									data-i18n="form_subheading"
+								>
+									Envianos un mensaje
+								</p>
+							</div>
+
+							<form
+								id="contact-form"
+								action="https://formsubmit.co/ajax/contacto.arkadigital@gmail.com"
+								method="POST"
+								class="space-y-4"
+							>
+								<input type="hidden" name="_subject" value="Nueva consulta desde el sitio web de Arka Digital" />
+								<input type="hidden" name="_template" value="table" />
+								<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+								<div class="grid sm:grid-cols-2 gap-4">
+									<div>
+										<label
+											class="block text-xs font-semibold text-slate-600 mb-1.5"
+											data-i18n="form_name_lbl"
+											>Nombre</label
+										>
+										<input
+											name="nombre"
+											type="text"
+											required
+											data-i18n-placeholder="form_name_ph"
+											placeholder="Tu nombre"
+											class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-arka-dark focus:outline-none focus:border-arka-blue focus:ring-2 focus:ring-arka-turquoise/40 transition-all"
+										/>
+									</div>
+									<div>
+										<label
+											class="block text-xs font-semibold text-slate-600 mb-1.5"
+											data-i18n="form_phone_lbl"
+											>Teléfono</label
+										>
+										<input
+											name="telefono"
+											type="tel"
+											data-i18n-placeholder="form_phone_ph"
+											placeholder="+54 9 ..."
+											class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-arka-dark focus:outline-none focus:border-arka-blue focus:ring-2 focus:ring-arka-turquoise/40 transition-all"
+										/>
+									</div>
+								</div>
+
+								<div>
+									<label
+										class="block text-xs font-semibold text-slate-600 mb-1.5"
+										>E-Mail</label
+									>
+									<input
+										name="email"
+										type="email"
+										required
+										placeholder="tu@empresa.com"
+										class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-arka-dark focus:outline-none focus:border-arka-blue focus:ring-2 focus:ring-arka-turquoise/40 transition-all"
+									/>
+								</div>
+
+								<div>
+									<label
+										class="block text-xs font-semibold text-slate-600 mb-1.5"
+										data-i18n="form_msg_lbl"
+										>Mensaje</label
+									>
+									<textarea
+										name="mensaje"
+										rows="4"
+										required
+										data-i18n-placeholder="form_msg_ph"
+										placeholder="Escribí tu mensaje..."
+										class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-arka-dark focus:outline-none focus:border-arka-blue focus:ring-2 focus:ring-arka-turquoise/40 transition-all resize-none"
+									></textarea>
+								</div>
+
+								<button
+									type="submit"
+									class="w-full py-3.5 rounded-full bg-arka-dark text-white font-bold text-sm sm:text-base hover:bg-arka-blue transition-colors flex items-center justify-center gap-2 cursor-pointer"
+								>
+									<span data-i18n="form_submit"
+										>Enviar consulta</span
+									>
+									<span class="text-arka-turquoise"
+										>&rarr;</span
+									>
+								</button>
+
+								<p
+									id="form-feedback"
+									class="hidden text-center text-sm font-semibold text-arka-blue bg-arka-turquoise/25 py-2.5 px-4 rounded-xl"
+									data-i18n="form_success"
+								>
+									¡Mensaje enviado con éxito! Nos pondremos en
+									contacto pronto.
+								</p>
+							</form>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- FOOTER COMPARTIDO -->
+		<footer class="bg-arka-dark text-white border-t border-white/10">
+			<div
+				class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-white/60"
+			>
+				<div class="flex items-center gap-3">
+					<span class="font-display font-bold text-white text-base"
+						>ARKA
+						<span class="text-arka-turquoise">DIGITAL</span></span
+					>
+					<span>&copy; 2026</span>
+				</div>
+				<p data-i18n="footer_rights">Todos los derechos reservados.</p>
+			</div>
+		</footer>
+
+		<div class="fixed bottom-5 right-5 z-[60] flex flex-col items-end gap-3">
+			<a
+				href="https://wa.me/543843401553?text=Hola%21%20Quisiera%20hacer%20una%20consulta."
+				target="_blank"
+				rel="noopener noreferrer"
+				aria-label="Abrir WhatsApp"
+				title="WhatsApp"
+				class="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-slate-900/25 flex items-center justify-center hover:bg-[#20BA5A] hover:-translate-y-1 transition-all"
+			>
+				<span class="mdi mdi-whatsapp text-3xl" aria-hidden="true"></span>
+			</a>
+
+			<button
+				id="back-to-top"
+				type="button"
+				aria-label="Volver arriba"
+				title="Volver arriba"
+				class="w-14 h-14 rounded-full bg-arka-dark text-arka-turquoise border border-arka-turquoise/40 shadow-lg shadow-slate-900/20 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 hover:bg-arka-blue"
+			>
+				<span class="mdi mdi-arrow-up text-2xl" aria-hidden="true"></span>
+			</button>
+		</div>
+
+		<!-- JAVASCRIPT: NAVEGACIÓN POR SECCIONES, IDIOMA (ES/EN) Y FILTROS -->
+		<script>
+			const translations = {
+				es: {
+					nav_services: "Servicios",
+					nav_projects: "Proyectos",
+					nav_methodology: "Metodología Ágil",
+					nav_about: "Nosotros",
+					nav_know_us: "Conocenos",
+					nav_contact: "Contacto",
+					nav_cta: "Hablemos",
+					hero_badge: "Software Factory & Diseño Digital",
+					hero_title: "Desarrollo de software a medida para empresas",
+					hero_subtitle:
+						"Desarrollamos sistemas web, aplicaciones móviles e integraciones a medida para optimizar procesos y acompañar el crecimiento de cada empresa.",
+					hero_btn_projects: "Explorar proyectos",
+					hero_btn_know_us: "Conocenos",
+					hero_card_1_lbl: "Arquitectura",
+					hero_card_1_val: "Web, Mobile & APIs Escalables",
+					hero_card_2_lbl: "Enfoque",
+					hero_card_2_val: "UX/UI Centrado en el Usuario",
+					hero_card_3_lbl: "Acompañamiento",
+					hero_card_3_val: "Soporte y Evolución Continua",
+					focus_tag: "Nuestro diferencial",
+					focus_title:
+						"Nuestro foco está en crear soluciones y acompañar",
+					focus_desc:
+						"Acompañamos a cada cliente desde la idea inicial hasta la implementación. Trabajamos en colaboración, ofreciendo desarrollo, soporte y mantenimiento para que cada solución evolucione junto a su negocio.",
+					pillar_1_title: "Optimización de procesos internos",
+					pillar_1_desc:
+						"Digitalizamos flujos operativos complejos para lograr trazabilidad y control en tiempo real.",
+					pillar_2_title: "Disminución de trabajo repetitivo",
+					pillar_2_desc:
+						"Automatizamos tareas manuales para reducir errores operativos y liberar tiempo estratégico.",
+					pillar_3_title: "Mayor velocidad de respuesta al cliente",
+					pillar_3_desc:
+						"Herramientas ágiles e integradas que aceleran la atención comercial y la entrega de servicio.",
+					pillar_4_title: "Ahorro de costos operativos",
+					pillar_4_desc:
+						"Arquitecturas eficientes y escalables que maximizan el retorno sobre la inversión tecnológica.",
+					services_tag: "Qué hacemos",
+					services_title:
+						"Servicios de desarrollo de software a medida",
+					services_subtitle:
+						"Desarrollamos software a medida para empresas, comercios y emprendedores. Definimos el alcance según los procesos y objetivos de cada proyecto.",
+					srv_1_title: "APIs e integración",
+					srv_1_desc:
+						"Integramos APIs REST y servicios para conectar sistemas, intercambiar información y automatizar flujos de trabajo. Podemos integrar pasarelas de pago y facturación electrónica.",
+					srv_2_title: "Sistemas web",
+					srv_2_desc:
+						"Desarrollamos plataformas accesibles desde el navegador, como sistemas de gestión (ERP/CRM), portales SaaS, herramientas administrativas y tiendas de comercio electrónico.",
+					srv_3_title: "Apps móviles",
+					srv_3_desc:
+						"Creamos aplicaciones nativas y multiplataforma para Android e iOS, incluidas soluciones para equipos de campo, logística, catálogos y toma de pedidos.",
+					srv_4_title: "Diseño UX/UI",
+					srv_4_desc:
+						"Diseñamos interfaces, prototipos interactivos y sistemas visuales centrados en la usabilidad, la claridad y las necesidades de cada producto digital.",
+					btn_more: "Consultar servicio",
+					faq_tag: "Respuestas claras",
+					faq_title:
+						"Preguntas frecuentes sobre desarrollo de software",
+					faq_1_q: "¿Qué tipo de software desarrolla Arka Digital?",
+					faq_1_a:
+						"Desarrollamos sistemas web, aplicaciones móviles para Android e iOS, integraciones entre plataformas y soluciones de diseño UX/UI. El alcance se define según las necesidades de cada proyecto.",
+					faq_2_q:
+						"¿Pueden crear un sistema web a medida para mi empresa?",
+					faq_2_a:
+						"Sí. El desarrollo puede incluir plataformas administrativas, sistemas de gestión ERP o CRM, portales SaaS y tiendas de comercio electrónico, según el alcance acordado.",
+					faq_3_q:
+						"¿Desarrollan aplicaciones móviles para Android e iOS?",
+					faq_3_a:
+						"Sí. Desarrollamos aplicaciones nativas y multiplataforma para Android e iOS, por ejemplo para operaciones en campo, logística, catálogos y gestión de pedidos.",
+					faq_4_q:
+						"¿Pueden integrar APIs o servicios que ya utilizamos?",
+					faq_4_a:
+						"Sí. El trabajo puede incluir APIs REST, pasarelas de pago, facturación electrónica y automatización de flujos entre sistemas y servicios.",
+					faq_5_q:
+						"¿Qué etapas puede incluir un proyecto de software?",
+					faq_5_a:
+						"El proceso puede abarcar definición del alcance, planificación, diseño UX/UI, desarrollo, revisión, publicación y mantenimiento. Las etapas se ajustan a cada proyecto.",
+					proj_tag: "Casos de éxito & Portfolio",
+					proj_title: "Nuestros proyectos",
+					filter_all: "Todos",
+					filter_web: "Sistemas Web",
+					filter_mobile: "Apps Móviles",
+					filter_api: "APIs & SaaS",
+					proj_1_desc:
+						"Sistema integral de ventas online conectado en tiempo real con inventario, facturación electrónica y gestión multi-sucursal.",
+					proj_2_desc:
+						"Aplicación móvil para preventistas y logística con sincronización offline, catálogo dinámico y trazabilidad de entregas.",
+					proj_3_desc:
+						"Arquitectura multi-tenant con reservas inteligentes, notificaciones automatizadas por WhatsApp e integración de pasarelas de pago.",
+					proj_case: "Solicitar demo",
+					agile_tag: "Proceso de trabajo",
+					agile_title: "Metodología Ágil",
+					agile_subtitle:
+						"Implementamos metodologías ágiles en todas las etapas de desarrollo, fomentando la innovación, la eficiencia y garantizando la satisfacción del cliente en cada entrega.",
+					step_1: "Definición y alcance del proyecto",
+					step_2: "Planificación",
+					step_3: "Diseño UX/UI",
+					step_4: "Preparación de contenido",
+					step_5: "Desarrollo de código",
+					step_6: "Revisión y prueba del sistema",
+					step_7: "Publicación y despliegue",
+					step_8: "Evaluación y optimización",
+					step_9: "Mantenimiento continuo",
+					team_title: "Nuestro equipo",
+					team_p1:
+						"Nuestro equipo de desarrolladores y diseñadores altamente capacitados utiliza las últimas tecnologías para garantizar soluciones confiables, escalables y seguras.",
+					team_p2:
+						"Trabajamos en estrecha colaboración con nuestros clientes en cada paso del proceso, ofreciendo soporte y mantenimiento continuo para que cada proyecto siga funcionando a la perfección.",
+					team_cta_text:
+						"¡Estamos listos para desarrollar tu proyecto!",
+					team_btn_know: "Conocenos",
+					team_btn_contact: "Contactar",
+					contact_tag: "Contacto",
+					contact_title:
+						"Nuestro equipo siempre está dispuesto a ayudarte",
+					contact_subtitle:
+						"Contanos sobre tu idea o desafío tecnológico y te responderemos a la brevedad con una propuesta a medida.",
+					form_heading: "¿Tenés alguna duda?",
+					form_subheading: "Envianos un mensaje",
+					form_name_lbl: "Nombre",
+					form_name_ph: "Tu nombre",
+					form_phone_lbl: "Teléfono",
+					form_phone_ph: "+54 9 ...",
+					form_msg_lbl: "Mensaje",
+					form_msg_ph: "Escribí tu mensaje...",
+					form_submit: "Enviar consulta",
+					form_success:
+						"¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.",
+					footer_rights: "Todos los derechos reservados.",
+					// Traducciones de la sección Conocenos
+					about_back: "Ir al inicio",
+					about_tag: "Sobre Arka Digital",
+					about_title:
+						"Estudio de desarrollo de software y diseño UX/UI",
+					about_intro_1:
+						"Somos un estudio de desarrollo de software a medida y diseño UX/UI para empresas, comercios y emprendedores.",
+					about_intro_2:
+						"Combinamos arquitectura sólida, interfaces minimalistas y cercanía humana: no somos solo proveedores de código, somos socios tecnológicos comprometidos con el crecimiento real de cada proyecto.",
+					stat_1: "Años de experiencia",
+					stat_2: "Desarrollo a medida",
+					stat_3: "Equipo multidisciplinario",
+					photo_caption_title: "Construyendo el futuro digital",
+					photo_caption_sub:
+						"Diseño, arquitectura y desarrollo colaborativo",
+					what_tag: "Nuestras capacidades",
+					what_title: "¿Qué es lo que hacemos en Arka Digital?",
+					what_subtitle:
+						"Cubrimos el ciclo completo de creación de productos digitales, desde la conceptualización visual hasta la infraestructura en producción.",
+					do_1_title: "Ingeniería Web Full-Stack",
+					do_1_desc:
+						"Desarrollamos plataformas administrativas, sistemas de gestión (ERP/CRM), portales SaaS y tiendas e-commerce con arquitecturas limpias y seguras.",
+					do_2_title: "Diseño UX/UI & Branding",
+					do_2_desc:
+						"Creamos prototipos interactivos de alta fidelidad, sistemas de diseño e identidad visual centrados en la usabilidad y conversión de cada usuario.",
+					do_3_title: "Aplicaciones Móviles",
+					do_3_desc:
+						"Construimos apps para Android e iOS optimizadas para trabajo en campo, logística, pedidos comerciales y experiencia directa con clientes.",
+					do_4_title: "Integraciones & Automatización",
+					do_4_desc:
+						"Conectamos sistemas mediante APIs REST, pasarelas de pago, facturación electrónica, bots y flujos automatizados que ahorran horas operativas.",
+					about_banner_title: "¿Tenés un proyecto en mente?",
+					about_banner_sub:
+						"Conversemos sobre cómo podemos ayudarte a llevarlo a producción.",
+					about_banner_btn: "Iniciar conversación",
+				},
+				en: {
+					nav_services: "Services",
+					nav_projects: "Projects",
+					nav_methodology: "Agile Methodology",
+					nav_about: "Team",
+					nav_know_us: "About Us",
+					nav_contact: "Contact",
+					nav_cta: "Let's Talk",
+					hero_badge: "Software Factory & Digital Design",
+					hero_title: "Custom software development for businesses",
+					hero_subtitle:
+						"We build custom web systems, mobile apps, and integrations to streamline operations and support business growth.",
+					hero_btn_projects: "Explore projects",
+					hero_btn_know_us: "About Us",
+					hero_card_1_lbl: "Architecture",
+					hero_card_1_val: "Scalable Web, Mobile & APIs",
+					hero_card_2_lbl: "Approach",
+					hero_card_2_val: "User-Centered UX/UI Design",
+					hero_card_3_lbl: "Partnership",
+					hero_card_3_val: "Continuous Support & Evolution",
+					focus_tag: "Our edge",
+					focus_title:
+						"Our focus is creating solutions and partnering with you",
+					focus_desc:
+						"We guide every client from initial concept to deployment. Working collaboratively, we provide development, support, and maintenance so every solution scales with your business.",
+					pillar_1_title: "Internal process optimization",
+					pillar_1_desc:
+						"We digitize complex operational workflows to deliver real-time visibility and control.",
+					pillar_2_title: "Reduction of repetitive tasks",
+					pillar_2_desc:
+						"We automate manual operations to minimize human error and free up strategic time.",
+					pillar_3_title: "Faster customer response times",
+					pillar_3_desc:
+						"Agile, integrated tools that accelerate sales response and service delivery.",
+					pillar_4_title: "Operational cost savings",
+					pillar_4_desc:
+						"Efficient, scalable architectures built to maximize your technology ROI.",
+					services_tag: "What we do",
+					services_title: "Custom software development services",
+					services_subtitle:
+						"We build custom software for businesses, retailers, and entrepreneurs. Scope is defined around each project's processes and goals.",
+					srv_1_title: "APIs & Integration",
+					srv_1_desc:
+						"We integrate REST APIs and services to connect systems, exchange information, and automate workflows. Integrations can include payment gateways and electronic invoicing.",
+					srv_2_title: "Web Systems",
+					srv_2_desc:
+						"We build browser-accessible platforms such as management systems (ERP/CRM), SaaS portals, admin tools, and e-commerce stores.",
+					srv_3_title: "Mobile Apps",
+					srv_3_desc:
+						"We build native and cross-platform apps for Android and iOS, including solutions for field teams, logistics, catalogs, and order management.",
+					srv_4_title: "UX/UI Design",
+					srv_4_desc:
+						"We design interfaces, interactive prototypes, and visual systems focused on usability, clarity, and each digital product's needs.",
+					btn_more: "Ask about this service",
+					faq_tag: "Clear answers",
+					faq_title:
+						"Frequently asked questions about software development",
+					faq_1_q: "What kind of software does Arka Digital develop?",
+					faq_1_a:
+						"We develop web systems, mobile apps for Android and iOS, platform integrations, and UX/UI design solutions. Scope is defined around each project's needs.",
+					faq_2_q:
+						"Can you build a custom web system for my business?",
+					faq_2_a:
+						"Yes. A project can include admin platforms, ERP or CRM systems, SaaS portals, and e-commerce stores, based on the agreed scope.",
+					faq_3_q: "Do you develop mobile apps for Android and iOS?",
+					faq_3_a:
+						"Yes. We build native and cross-platform Android and iOS apps, for example for field operations, logistics, catalogs, and order management.",
+					faq_4_q:
+						"Can you integrate APIs or services we already use?",
+					faq_4_a:
+						"Yes. Work can include REST APIs, payment gateways, electronic invoicing, and workflow automation between systems and services.",
+					faq_5_q: "What stages can a software project include?",
+					faq_5_a:
+						"The process can cover scope definition, planning, UX/UI design, development, review, deployment, and maintenance. Stages are tailored to each project.",
+					proj_tag: "Case Studies & Portfolio",
+					proj_title: "Our projects",
+					filter_all: "All",
+					filter_web: "Web Systems",
+					filter_mobile: "Mobile Apps",
+					filter_api: "APIs & SaaS",
+					proj_1_desc:
+						"End-to-end online sales platform synced in real time with inventory, electronic invoicing, and multi-branch management.",
+					proj_2_desc:
+						"Mobile app for field sales and logistics featuring offline sync, dynamic catalogs, and delivery tracking.",
+					proj_3_desc:
+						"Multi-tenant architecture with smart booking, automated WhatsApp notifications, and payment gateway integration.",
+					proj_case: "Request demo",
+					agile_tag: "Workflow",
+					agile_title: "Agile Methodology",
+					agile_subtitle:
+						"We apply agile methodologies across every stage of development, fostering innovation, efficiency, and client satisfaction in every sprint.",
+					step_1: "Project definition & scope",
+					step_2: "Planning",
+					step_3: "UX/UI Design",
+					step_4: "Content preparation",
+					step_5: "Code development",
+					step_6: "System review & QA testing",
+					step_7: "Deployment & launch",
+					step_8: "Evaluation & optimization",
+					step_9: "Continuous maintenance",
+					team_title: "Our team",
+					team_p1:
+						"Our highly skilled team of developers and designers leverages modern technologies to ensure reliable, scalable, and secure solutions.",
+					team_p2:
+						"We work closely with our clients at every step of the development lifecycle, offering ongoing support and maintenance so every project runs seamlessly.",
+					team_cta_text: "We are ready to build your project!",
+					team_btn_know: "About Us",
+					team_btn_contact: "Contact",
+					contact_tag: "Contact",
+					contact_title: "Our team is always ready to help you",
+					contact_subtitle:
+						"Tell us about your idea or technical challenge and we will get back to you shortly with a tailored proposal.",
+					form_heading: "Have any questions?",
+					form_subheading: "Send us a message",
+					form_name_lbl: "Name",
+					form_name_ph: "Your name",
+					form_phone_lbl: "Phone",
+					form_phone_ph: "+1 ...",
+					form_msg_lbl: "Message",
+					form_msg_ph: "Write your message...",
+					form_submit: "Send inquiry",
+					form_success:
+						"Message sent successfully! We will be in touch soon.",
+					footer_rights: "All rights reserved.",
+					// About section EN
+					about_back: "Back to top",
+					about_tag: "About Arka Digital",
+					about_title: "Software development and UX/UI design studio",
+					about_intro_1:
+						"We are a custom software development and UX/UI design studio serving businesses, retailers, and entrepreneurs.",
+					about_intro_2:
+						"We blend solid architecture, minimalist interfaces, and human closeness: we aren't just code vendors—we are technology partners committed to the real growth of every project.",
+					stat_1: "Years of experience",
+					stat_2: "Custom development",
+					stat_3: "Multidisciplinary team",
+					photo_caption_title: "Building the digital future",
+					photo_caption_sub:
+						"Design, architecture & collaborative engineering",
+					what_tag: "Our capabilities",
+					what_title: "What do we do at Arka Digital?",
+					what_subtitle:
+						"We cover the entire lifecycle of digital product creation, from visual prototyping to production cloud infrastructure.",
+					do_1_title: "Full-Stack Web Engineering",
+					do_1_desc:
+						"We build admin platforms, management systems (ERP/CRM), SaaS portals, and e-commerce stores with clean, secure architectures.",
+					do_2_title: "UX/UI Design & Branding",
+					do_2_desc:
+						"We craft high-fidelity interactive prototypes, design systems, and brand identities focused on usability and conversion.",
+					do_3_title: "Mobile Applications",
+					do_3_desc:
+						"We develop Android and iOS apps optimized for field operations, logistics, commercial orders, and direct customer engagement.",
+					do_4_title: "Integrations & Automation",
+					do_4_desc:
+						"We connect platforms via REST APIs, payment gateways, electronic invoicing, bots, and automated workflows that save operational hours.",
+					about_banner_title: "Have a project in mind?",
+					about_banner_sub:
+						"Let's talk about how we can help you bring it to production.",
+					about_banner_btn: "Start conversation",
+				},
+			};
+
+			const mobileMenu = document.getElementById("mobile-menu");
+			let currentLang = "es";
+
+			const seoMetadata = {
+				es: {
+					title: "Arka Digital | Desarrollo de software a medida",
+					description:
+						"Desarrollamos software a medida, sistemas web, aplicaciones móviles e integraciones para optimizar procesos y acompañar el crecimiento de cada empresa.",
+					locale: "es_AR",
+				},
+				en: {
+					title: "Arka Digital | Custom software development",
+					description:
+						"We build custom software, web systems, mobile apps, and integrations to streamline operations and help businesses grow.",
+					locale: "en_US",
+				},
+			};
+
+			function updateSeoMetadata() {
+				const metadata = seoMetadata[currentLang];
+				document.title = metadata.title;
+				document
+					.querySelector('meta[name="description"]')
+					.setAttribute("content", metadata.description);
+				document
+					.querySelector('meta[property="og:title"]')
+					.setAttribute("content", metadata.title);
+				document
+					.querySelector('meta[property="og:description"]')
+					.setAttribute("content", metadata.description);
+				document
+					.querySelector('meta[property="og:locale"]')
+					.setAttribute("content", metadata.locale);
+				document
+					.querySelector('meta[name="twitter:title"]')
+					.setAttribute("content", metadata.title);
+				document
+					.querySelector('meta[name="twitter:description"]')
+					.setAttribute("content", metadata.description);
+			}
+
+			function closeMobileMenu() {
+				mobileMenu.classList.add("hidden");
+			}
+
+			// Internacionalización ES / EN
+			const langToggleBtn = document.getElementById("lang-toggle");
+			const langLabel = document.getElementById("lang-label");
+
+			function setLanguage(lang) {
+				currentLang = lang;
+				document.documentElement.lang = lang === "es" ? "es-AR" : lang;
+				langLabel.textContent = lang === "es" ? "EN" : "ES";
+
+				const whatsappFloat = document.getElementById("whatsapp-float");
+				const whatsappLabel = lang === "es" ? "Abrir WhatsApp" : "Open WhatsApp";
+				whatsappFloat.setAttribute("aria-label", whatsappLabel);
+				whatsappFloat.setAttribute("title", whatsappLabel);
+
+				const backToTopLabel =
+					lang === "es" ? "Volver arriba" : "Back to top";
+				backToTopBtn.setAttribute("aria-label", backToTopLabel);
+				backToTopBtn.setAttribute("title", backToTopLabel);
+
+				document.querySelectorAll("[data-i18n]").forEach((el) => {
+					const key = el.getAttribute("data-i18n");
+					if (translations[lang][key]) {
+						el.textContent = translations[lang][key];
+					}
+				});
+
+				document
+					.querySelectorAll("[data-i18n-placeholder]")
+					.forEach((el) => {
+						const key = el.getAttribute("data-i18n-placeholder");
+						if (translations[lang][key]) {
+							el.setAttribute(
+								"placeholder",
+								translations[lang][key],
+							);
+						}
+					});
+
+				updateSeoMetadata();
+			}
+
+			langToggleBtn.addEventListener("click", () => {
+				setLanguage(currentLang === "es" ? "en" : "es");
+			});
+
+			// Botones flotantes
+			const backToTopBtn = document.getElementById("back-to-top");
+
+			window.addEventListener("scroll", () => {
+				const showBackToTop = window.scrollY > 500;
+				backToTopBtn.classList.toggle("opacity-0", !showBackToTop);
+				backToTopBtn.classList.toggle("pointer-events-none", !showBackToTop);
+				backToTopBtn.classList.toggle("translate-y-3", !showBackToTop);
+				backToTopBtn.classList.toggle("opacity-100", showBackToTop);
+				backToTopBtn.classList.toggle("translate-y-0", showBackToTop);
+			});
+
+			backToTopBtn.addEventListener("click", () => {
+				window.scrollTo({ top: 0, behavior: "smooth" });
+			});
+
+			// Menú móvil
+			const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+			mobileMenuBtn.addEventListener("click", () => {
+				mobileMenu.classList.toggle("hidden");
+			});
+
+			// Filtro de proyectos
+			const filterBtns = document.querySelectorAll(".filter-btn");
+			const projectCards = document.querySelectorAll(".project-card");
+
+			filterBtns.forEach((btn) => {
+				btn.addEventListener("click", () => {
+					filterBtns.forEach((b) => {
+						b.classList.remove("bg-arka-dark", "text-white");
+						b.classList.add("bg-slate-100", "text-slate-700");
+					});
+					btn.classList.remove("bg-slate-100", "text-slate-700");
+					btn.classList.add("bg-arka-dark", "text-white");
+
+					const filter = btn.getAttribute("data-filter");
+					projectCards.forEach((card) => {
+						if (
+							filter === "all" ||
+							card.getAttribute("data-category") === filter
+						) {
+							card.classList.remove("hidden");
+						} else {
+							card.classList.add("hidden");
+						}
+					});
+				});
+			});
+
+			// Formulario de contacto
+			const contactForm = document.getElementById("contact-form");
+			const formFeedback = document.getElementById("form-feedback");
+			contactForm.addEventListener("submit", async (e) => {
+				e.preventDefault();
+
+				const submitButton = contactForm.querySelector('button[type="submit"]');
+				const submitLabel = submitButton.querySelector("span");
+
+				submitButton.disabled = true;
+				submitLabel.textContent = "Enviando...";
+				formFeedback.classList.add("hidden");
+
+				try {
+					const response = await fetch(contactForm.action, {
+						method: "POST",
+						headers: {
+							Accept: "application/json",
+						},
+						body: new FormData(contactForm),
+					});
+
+					const result = await response.json();
+					if (!response.ok) {
+						throw new Error(result.message || "No se pudo enviar el mensaje.");
+					}
+
+					formFeedback.classList.remove("hidden");
+					contactForm.reset();
+					setTimeout(() => formFeedback.classList.add("hidden"), 5000);
+				} catch (error) {
+					alert(error.message || "No se pudo enviar el mensaje.");
+				} finally {
+					submitButton.disabled = false;
+					submitLabel.textContent = document.documentElement.lang === "en"
+						? "Send inquiry"
+						: "Enviar consulta";
+				}
+			});
+
+			// Intersection Observer para animaciones fade-up
+			const observer = new IntersectionObserver(
+				(entries) => {
+					entries.forEach((entry) => {
+						if (entry.isIntersecting) {
+							entry.target.classList.add("visible");
+						}
+					});
+				},
+				{ threshold: 0.12 },
+			);
+
+			document
+				.querySelectorAll(".fade-up")
+				.forEach((el) => observer.observe(el));
+		</script>
+	</body>
+</html>
