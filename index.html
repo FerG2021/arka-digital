@@ -127,6 +127,37 @@
 				opacity: 1;
 				transform: translateY(0);
 			}
+
+			@keyframes gear-spin {
+				to {
+					transform: rotate(360deg);
+				}
+			}
+
+			.group .gear-spin {
+				animation: gear-spin 2s linear infinite;
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				.group .gear-spin {
+					animation: none;
+				}
+			}
+
+			@keyframes dollar-pulse {
+				0%,
+				100% {
+					transform: scale(1);
+				}
+				50% {
+					transform: scale(1.2);
+				}
+			}
+
+			.dollar-pulse {
+				animation: dollar-pulse 1.2s ease-in-out infinite;
+				transform-origin: center;
+			}
 		</style>
 	</head>
 	<body
@@ -490,7 +521,7 @@
 								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
 							>
 								<span
-									class="mdi mdi-cog-outline text-3xl"
+									class="mdi mdi-cog-outline text-3xl gear-spin" 
 									aria-hidden="true"
 								></span>
 							</div>
@@ -516,7 +547,7 @@
 								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
 							>
 								<span
-									class="mdi mdi-sync text-3xl"
+									class="mdi mdi-sync text-3xl gear-spin"
 									aria-hidden="true"
 								></span>
 							</div>
@@ -542,7 +573,7 @@
 								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
 							>
 								<span
-									class="mdi mdi-flash-outline text-3xl"
+									class="mdi mdi-flash-outline text-3xl dollar-pulse"
 									aria-hidden="true"
 								></span>
 							</div>
@@ -568,7 +599,7 @@
 								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
 							>
 								<span
-									class="mdi mdi-currency-usd text-3xl"
+									class="mdi mdi-currency-usd text-3xl dollar-pulse"
 									aria-hidden="true"
 								></span>
 							</div>
