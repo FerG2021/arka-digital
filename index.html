@@ -158,6 +158,102 @@
 				animation: dollar-pulse 1.2s ease-in-out infinite;
 				transform-origin: center;
 			}
+
+			.arkito-face {
+				display: block;
+				width: 5rem;
+				height: auto;
+			}
+
+			.arkito-smile {
+				transition: opacity 150ms ease-out;
+			}
+
+			.arkito-yawn-mouth {
+				opacity: 0;
+				transform: scaleY(0.1);
+				transform-box: fill-box;
+				transform-origin: center;
+				transition: opacity 150ms ease-out;
+			}
+
+			#arkito-float.is-yawning .arkito-smile {
+				opacity: 0;
+			}
+
+			#arkito-float.is-yawning .arkito-yawn-mouth {
+				opacity: 1;
+				animation: arkito-yawn 1.8s ease-in-out;
+			}
+
+			.arkito-pupil {
+				transition:
+					cx 120ms ease-out,
+					cy 120ms ease-out;
+			}
+
+			@keyframes arkito-yawn {
+				0%,
+				100% {
+					transform: scaleY(0.1);
+				}
+				20%,
+				70% {
+					transform: scaleY(1);
+				}
+				45% {
+					transform: scaleY(0.8);
+				}
+			}
+
+			.arkito-eye {
+				transform-box: fill-box;
+				transform-origin: center;
+				animation: arkito-blink 4.8s ease-in-out infinite;
+			}
+
+			.back-to-top-slot {
+				height: 0;
+				margin-top: 0;
+				overflow: hidden;
+				transition:
+					height 300ms ease,
+					margin-top 300ms ease;
+			}
+
+			.back-to-top-slot.is-visible {
+				height: 3.5rem;
+				margin-top: 0.75rem;
+			}
+
+			@keyframes arkito-blink {
+				0%,
+				93%,
+				100% {
+					transform: scaleY(1);
+				}
+				95%,
+				97% {
+					transform: scaleY(0.08);
+				}
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				.arkito-eye {
+					animation: none;
+				}
+				.arkito-smile,
+				.arkito-yawn-mouth {
+					transition: none;
+				}
+				#arkito-float.is-yawning .arkito-yawn-mouth {
+					animation: none;
+					transform: scaleY(1);
+				}
+				.back-to-top-slot {
+					transition: none;
+				}
+			}
 		</style>
 	</head>
 	<body
@@ -383,7 +479,10 @@
 						</div>
 					</div>
 
-					<div class="lg:col-span-5 fade-up">
+					<div
+						id="hero-showcase"
+						class="lg:col-span-5 fade-up relative"
+					>
 						<div
 							class="bg-arka-blue/40 border border-white/10 rounded-3xl p-7 lg:p-8 backdrop-blur-sm space-y-6"
 						>
@@ -402,7 +501,7 @@
 									></span>
 								</div>
 								<span
-									class="text-xs font-mono text-arka-turquoise"
+									class="mr-4 text-xs font-mono text-arka-turquoise lg:mr-24"
 									>arka-core // v2.6</span
 								>
 							</div>
@@ -521,7 +620,7 @@
 								class="w-14 h-14 rounded-2xl bg-arka-turquoise/20 text-arka-blue flex items-center justify-center mb-5 group-hover:bg-arka-turquoise group-hover:text-arka-dark transition-colors"
 							>
 								<span
-									class="mdi mdi-cog-outline text-3xl gear-spin" 
+									class="mdi mdi-cog-outline text-3xl gear-spin"
 									aria-hidden="true"
 								></span>
 							</div>
@@ -1012,6 +1111,438 @@
 						class="grid md:grid-cols-3 gap-7 fade-up"
 						id="projects-grid"
 					>
+						<!-- PROYECTO 1: MYTHOS CAFÉ & BODEGA -->
+						<article
+							data-category="web"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-dark via-arka-blue to-arka-dark p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										data-i18n="proj_1_badge"
+										>Carta Digital QR & Pedidos</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+										data-i18n="proj_1_title"
+									>
+										Carta Digital QR
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_1_desc"
+									>
+										Menú digital autogestionable pensado
+										para acceso por QR en mesa. Incluye
+										buscador instantáneo, filtros por
+										categoría, personalización de notas por
+										producto y envío directo de la comanda
+										por WhatsApp.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Vue js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Tailwind CSS</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>WhatsApp API</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Mobile-First</span
+										>
+									</div>
+								</div>
+							</div>
+							<div
+								class="px-6 pb-6 flex items-center justify-between gap-4 border-t border-slate-100 pt-4"
+							>
+								<a
+									href="https://digital-menu-rho-nine.vercel.app/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_demo"
+										>Ver demo en vivo</span
+									>
+									<span
+										class="mdi mdi-open-in-new text-base"
+									></span>
+								</a>
+								<a
+									href="#contacto"
+									class="text-xs font-semibold text-slate-500 hover:text-arka-dark transition-colors"
+									data-i18n="proj_quote"
+								>
+									Consultar similar
+								</a>
+							</div>
+						</article>
+
+						<!-- PROYECTO 2: ÉLAN BEAUTY STUDIO -->
+						<article
+							data-category="web"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-blue via-arka-dark to-arka-blue p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoiseDark/25 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										data-i18n="proj_2_badge"
+										>Reservas Online & Turnero</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+										data-i18n="proj_2_title"
+									>
+										Reservas Online & Turnero
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_2_desc"
+									>
+										Asistente interactivo paso a paso
+										(wizard) para reserva de turnos en
+										centros de estética. Permite elegir
+										servicio, visualizar disponibilidad en
+										calendario, seleccionar franja horaria y
+										generar un ticket digital con
+										confirmación por WhatsApp.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Vue js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>JavaScript ES6</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Tailwind CSS</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>UI Wizard</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>WhatsApp API</span
+										>
+									</div>
+								</div>
+							</div>
+							<div
+								class="px-6 pb-6 flex items-center justify-between gap-4 border-t border-slate-100 pt-4"
+							>
+								<a
+									href="https://beauty-studio-web-mockup.vercel.app/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_demo"
+										>Ver demo en vivo</span
+									>
+									<span
+										class="mdi mdi-open-in-new text-base"
+									></span>
+								</a>
+								<a
+									href="#contacto"
+									class="text-xs font-semibold text-slate-500 hover:text-arka-dark transition-colors"
+									data-i18n="proj_quote"
+								>
+									Consultar similar
+								</a>
+							</div>
+						</article>
+
+						<!-- PROYECTO 3: PREVENTAAPP -->
+						<article
+							data-category="mobile"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-dark to-arka-blue p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										data-i18n="proj_3_badge"
+										>App Preventa & Logística</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+										data-i18n="proj_3_title"
+									>
+										PreventaApp • Pedidos en Ruta
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_3_desc"
+									>
+										Aplicación móvil diseñada para
+										vendedores en calle y distribuidoras.
+										Cuenta con búsqueda rápida de clientes y
+										SKUs, edición ágil de cantidades o
+										descuentos, desglose impositivo y envío
+										sincronizado hacia API central.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Mobile Web App</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>REST API</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Tailwind CSS</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>UX Táctil</span
+										>
+									</div>
+								</div>
+							</div>
+							<div
+								class="px-6 pb-6 flex items-center justify-between gap-4 border-t border-slate-100 pt-4"
+							>
+								<a
+									href="https://preventa-app-n72b.vercel.app/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_demo"
+										>Ver demo en vivo</span
+									>
+									<span
+										class="mdi mdi-open-in-new text-base"
+									></span>
+								</a>
+								<a
+									href="#contacto"
+									class="text-xs font-semibold text-slate-500 hover:text-arka-dark transition-colors"
+									data-i18n="proj_quote"
+								>
+									Consultar similar
+								</a>
+							</div>
+						</article>
+
+						<!-- PROYECTO 4: GYMOS (PANEL DE GESTIÓN + TERMINAL DE INGRESO) -->
+						<article
+							data-category="api"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-blue via-arka-dark to-arka-blue p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										data-i18n="proj_4_badge"
+										>SaaS Multi-Tenant & Control de
+										Acceso</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+										data-i18n="proj_4_title"
+									>
+										GymOS • Gestión & Check-In
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_4_desc"
+									>
+										Plataforma integral compuesta por un
+										panel administrativo (métricas
+										financieras, control de cuotas, alertas
+										de retención y punto de venta) conectado
+										a una terminal táctil en puerta con
+										validación por DNI, modo offline y
+										generación de QR de rutinas.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>SaaS Architecture</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Chart.js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>QRCode.js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Offline Cache</span
+										>
+									</div>
+								</div>
+							</div>
+							<div
+								class="px-6 pb-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4"
+							>
+								<div class="flex items-center gap-4">
+									<a
+										href="https://gym-os-panel-gestion-mockup.vercel.app/"
+										target="_blank"
+										rel="noopener noreferrer"
+										class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1 transition-colors"
+									>
+										<span data-i18n="proj_demo_panel"
+											>Demo Panel</span
+										>
+										<span
+											class="mdi mdi-open-in-new text-sm"
+										></span>
+									</a>
+									<a
+										href="https://gym-os-terminal-ingreso-mockup.vercel.app/"
+										target="_blank"
+										rel="noopener noreferrer"
+										class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1 transition-colors"
+									>
+										<span data-i18n="proj_demo_kiosk"
+											>Demo Puerta</span
+										>
+										<span
+											class="mdi mdi-open-in-new text-sm"
+										></span>
+									</a>
+								</div>
+								<a
+									href="#contacto"
+									class="text-xs font-semibold text-slate-500 hover:text-arka-dark transition-colors"
+									data-i18n="proj_quote"
+								>
+									Consultar similar
+								</a>
+							</div>
+						</article>
+
+						<!-- PROYECTO 5: NEXO PUNTO DE VENTA -->
+						<article
+							data-category="web"
+							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
+						>
+							<div>
+								<div
+									class="h-48 bg-gradient-to-br from-arka-dark via-arka-blue to-arka-dark p-6 flex flex-col justify-between relative overflow-hidden"
+								>
+									<div
+										class="absolute right-0 bottom-0 w-32 h-32 bg-arka-turquoise/20 rounded-tl-full"
+									></div>
+									<span
+										class="self-start px-3 py-1 rounded-full bg-white/10 text-arka-turquoise text-xs font-mono backdrop-blur-sm"
+										data-i18n="proj_1_badge"
+										>Punto de venta para locales comerciales</span
+									>
+									<h3
+										class="font-display text-white font-bold text-xl relative z-10"
+										data-i18n="proj_1_title"
+									>
+										Nexo Punto de Venta
+									</h3>
+								</div>
+								<div class="p-6 space-y-3">
+									<p
+										class="text-slate-600 text-sm leading-relaxed"
+										data-i18n="proj_1_desc"
+									>
+										Software de punto de venta para comercios y locales gastronómicos. Permite registrar ventas, generar tickets, controlar stock y administrar clientes desde un navegador web.
+									</p>
+									<div class="flex flex-wrap gap-2 pt-2">
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Vue js</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Tailwind CSS</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>WhatsApp API</span
+										>
+										<span
+											class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-arka-blue"
+											>Conexión con impresora térmica</span
+										>
+									</div>
+								</div>
+							</div>
+							<div
+								class="px-6 pb-6 flex items-center justify-between gap-4 border-t border-slate-100 pt-4"
+							>
+								<a
+									href="https://nexo-punto-venta-mockup.vercel.app/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="text-sm font-bold text-arka-blue group-hover:text-arka-turquoiseDark inline-flex items-center gap-1.5 transition-colors"
+								>
+									<span data-i18n="proj_demo"
+										>Ver demo en vivo</span
+									>
+									<span
+										class="mdi mdi-open-in-new text-base"
+									></span>
+								</a>
+								<a
+									href="#contacto"
+									class="text-xs font-semibold text-slate-500 hover:text-arka-dark transition-colors"
+									data-i18n="proj_quote"
+								>
+									Consultar similar
+								</a>
+							</div>
+						</article>
+					</div>
+
+					<!-- <div
+						class="grid md:grid-cols-3 gap-7 fade-up"
+						id="projects-grid"
+					>
 						<article
 							data-category="web"
 							class="project-card group rounded-3xl border border-slate-200 overflow-hidden bg-white hover:border-arka-turquoise hover:shadow-xl transition-all flex flex-col justify-between"
@@ -1191,7 +1722,7 @@
 								</a>
 							</div>
 						</article>
-					</div>
+					</div> -->
 				</div>
 			</section>
 
@@ -1903,7 +2434,7 @@
 									></span>
 								</span>
 								<a
-									id="whatsapp-float"
+									id="whatsapp-contact"
 									href="https://wa.me/543843401553?text=Hola%21%20Quisiera%20hacer%20una%20consulta."
 									target="_blank"
 									class="hover:text-arka-blue transition-colors"
@@ -1955,9 +2486,23 @@
 								method="POST"
 								class="space-y-4"
 							>
-								<input type="hidden" name="_subject" value="Nueva consulta desde el sitio web de Arka Digital" />
-								<input type="hidden" name="_template" value="table" />
-								<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+								<input
+									type="hidden"
+									name="_subject"
+									value="Nueva consulta desde el sitio web de Arka Digital"
+								/>
+								<input
+									type="hidden"
+									name="_template"
+									value="table"
+								/>
+								<input
+									type="text"
+									name="_honey"
+									style="display: none"
+									tabindex="-1"
+									autocomplete="off"
+								/>
 								<div class="grid sm:grid-cols-2 gap-4">
 									<div>
 										<label
@@ -2063,27 +2608,128 @@
 			</div>
 		</footer>
 
-		<div class="fixed bottom-5 right-5 z-[60] flex flex-col items-end gap-3">
-			<a
-				href="https://wa.me/543843401553?text=Hola%21%20Quisiera%20hacer%20una%20consulta."
-				target="_blank"
-				rel="noopener noreferrer"
-				aria-label="Abrir WhatsApp"
-				title="WhatsApp"
-				class="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-slate-900/25 flex items-center justify-center hover:bg-[#20BA5A] hover:-translate-y-1 transition-all"
-			>
-				<span class="mdi mdi-whatsapp text-3xl" aria-hidden="true"></span>
-			</a>
+		<div class="fixed bottom-5 right-1 z-[60] flex flex-col items-center">
+			<div class="flex flex-col items-center gap-3">
+				<a
+					id="arkito-float"
+					href="#inicio"
+					aria-label="Ir al inicio con Arkito"
+					title="Ir al inicio"
+					class="w-18 h-18 flex items-center justify-center transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arka-turquoise focus-visible:ring-offset-2 focus-visible:ring-offset-arka-dark"
+				>
+					<svg
+						class="arkito-face"
+						viewBox="0 0 200 150"
+						aria-hidden="true"
+						focusable="false"
+					>
+						<rect
+							x="20"
+							y="15"
+							width="160"
+							height="120"
+							rx="30"
+							fill="#09182c"
+						/>
+						<rect
+							x="35"
+							y="20"
+							width="130"
+							height="108"
+							rx="25"
+							fill="#082955"
+						/>
+						<rect
+							x="43"
+							y="26"
+							width="114"
+							height="96"
+							rx="20"
+							fill="#67d7b1"
+						/>
+						<rect
+							x="48"
+							y="31"
+							width="104"
+							height="86"
+							rx="16"
+							fill="#09182c"
+						/>
+						<g class="arkito-eye">
+							<circle cx="78" cy="66" r="14" fill="#d9fff2" />
+							<circle
+								class="arkito-pupil"
+								cx="78"
+								cy="66"
+								r="5"
+								fill="#082955"
+								data-center-x="78"
+								data-center-y="66"
+							/>
+						</g>
+						<g class="arkito-eye">
+							<circle cx="122" cy="66" r="14" fill="#d9fff2" />
+							<circle
+								class="arkito-pupil"
+								cx="122"
+								cy="66"
+								r="5"
+								fill="#082955"
+								data-center-x="122"
+								data-center-y="66"
+							/>
+						</g>
+						<path
+							class="arkito-smile"
+							d="M83 96 Q100 112 117 96"
+							fill="none"
+							stroke="#67d7b1"
+							stroke-width="6"
+							stroke-linecap="round"
+						/>
+						<ellipse
+							class="arkito-yawn-mouth"
+							cx="100"
+							cy="101"
+							rx="9"
+							ry="14"
+							fill="#09182c"
+							stroke="#67d7b1"
+							stroke-width="5"
+						/>
+					</svg>
+				</a>
 
-			<button
-				id="back-to-top"
-				type="button"
-				aria-label="Volver arriba"
-				title="Volver arriba"
-				class="w-14 h-14 rounded-full bg-arka-dark text-arka-turquoise border border-arka-turquoise/40 shadow-lg shadow-slate-900/20 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 hover:bg-arka-blue"
-			>
-				<span class="mdi mdi-arrow-up text-2xl" aria-hidden="true"></span>
-			</button>
+				<a
+					id="whatsapp-float"
+					href="https://wa.me/543843401553?text=Hola%21%20Quisiera%20hacer%20una%20consulta."
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Abrir WhatsApp"
+					title="WhatsApp"
+					class="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-slate-900/25 flex items-center justify-center hover:bg-[#20BA5A] hover:-translate-y-1 transition-all"
+				>
+					<span
+						class="mdi mdi-whatsapp text-3xl"
+						aria-hidden="true"
+					></span>
+				</a>
+			</div>
+
+			<div id="back-to-top-slot" class="back-to-top-slot">
+				<button
+					id="back-to-top"
+					type="button"
+					aria-label="Volver arriba"
+					title="Volver arriba"
+					class="w-14 h-14 rounded-full bg-arka-dark text-arka-turquoise border border-arka-turquoise/40 shadow-lg shadow-slate-900/20 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 hover:bg-arka-blue"
+				>
+					<span
+						class="mdi mdi-arrow-up text-2xl"
+						aria-hidden="true"
+					></span>
+				</button>
+			</div>
 		</div>
 
 		<!-- JAVASCRIPT: NAVEGACIÓN POR SECCIONES, IDIOMA (ES/EN) Y FILTROS -->
@@ -2470,9 +3116,21 @@
 				langLabel.textContent = lang === "es" ? "EN" : "ES";
 
 				const whatsappFloat = document.getElementById("whatsapp-float");
-				const whatsappLabel = lang === "es" ? "Abrir WhatsApp" : "Open WhatsApp";
+				const whatsappLabel =
+					lang === "es" ? "Abrir WhatsApp" : "Open WhatsApp";
 				whatsappFloat.setAttribute("aria-label", whatsappLabel);
 				whatsappFloat.setAttribute("title", whatsappLabel);
+
+				const arkitoFloat = document.getElementById("arkito-float");
+				const arkitoLabel =
+					lang === "es"
+						? "Ir al inicio con Arkito"
+						: "Go to top with Arkito";
+				arkitoFloat.setAttribute("aria-label", arkitoLabel);
+				arkitoFloat.setAttribute(
+					"title",
+					lang === "es" ? "Ir al inicio" : "Back to top",
+				);
 
 				const backToTopLabel =
 					lang === "es" ? "Volver arriba" : "Back to top";
@@ -2507,15 +3165,23 @@
 
 			// Botones flotantes
 			const backToTopBtn = document.getElementById("back-to-top");
+			const backToTopSlot = document.getElementById("back-to-top-slot");
 
-			window.addEventListener("scroll", () => {
+			const updateBackToTopVisibility = () => {
 				const showBackToTop = window.scrollY > 500;
+				backToTopSlot.classList.toggle("is-visible", showBackToTop);
 				backToTopBtn.classList.toggle("opacity-0", !showBackToTop);
-				backToTopBtn.classList.toggle("pointer-events-none", !showBackToTop);
+				backToTopBtn.classList.toggle(
+					"pointer-events-none",
+					!showBackToTop,
+				);
 				backToTopBtn.classList.toggle("translate-y-3", !showBackToTop);
 				backToTopBtn.classList.toggle("opacity-100", showBackToTop);
 				backToTopBtn.classList.toggle("translate-y-0", showBackToTop);
-			});
+			};
+
+			window.addEventListener("scroll", updateBackToTopVisibility);
+			updateBackToTopVisibility();
 
 			backToTopBtn.addEventListener("click", () => {
 				window.scrollTo({ top: 0, behavior: "smooth" });
@@ -2560,7 +3226,9 @@
 			contactForm.addEventListener("submit", async (e) => {
 				e.preventDefault();
 
-				const submitButton = contactForm.querySelector('button[type="submit"]');
+				const submitButton = contactForm.querySelector(
+					'button[type="submit"]',
+				);
 				const submitLabel = submitButton.querySelector("span");
 
 				submitButton.disabled = true;
@@ -2578,21 +3246,90 @@
 
 					const result = await response.json();
 					if (!response.ok) {
-						throw new Error(result.message || "No se pudo enviar el mensaje.");
+						throw new Error(
+							result.message || "No se pudo enviar el mensaje.",
+						);
 					}
 
 					formFeedback.classList.remove("hidden");
 					contactForm.reset();
-					setTimeout(() => formFeedback.classList.add("hidden"), 5000);
+					setTimeout(
+						() => formFeedback.classList.add("hidden"),
+						5000,
+					);
 				} catch (error) {
 					alert(error.message || "No se pudo enviar el mensaje.");
 				} finally {
 					submitButton.disabled = false;
-					submitLabel.textContent = document.documentElement.lang === "en"
-						? "Send inquiry"
-						: "Enviar consulta";
+					submitLabel.textContent =
+						document.documentElement.lang === "en"
+							? "Send inquiry"
+							: "Enviar consulta";
 				}
 			});
+
+			const arkitoButton = document.getElementById("arkito-float");
+			const arkitoPupils = document.querySelectorAll(".arkito-pupil");
+			const reduceMotion = window.matchMedia(
+				"(prefers-reduced-motion: reduce)",
+			);
+			let arkitoIdleTimer;
+			let arkitoYawnTimer;
+
+			const resetArkitoGaze = () => {
+				arkitoPupils.forEach((pupil) => {
+					pupil.setAttribute("cx", pupil.dataset.centerX);
+					pupil.setAttribute("cy", pupil.dataset.centerY);
+				});
+			};
+
+			const scheduleArkitoYawn = () => {
+				clearTimeout(arkitoIdleTimer);
+				clearTimeout(arkitoYawnTimer);
+				arkitoButton.classList.remove("is-yawning");
+				arkitoIdleTimer = setTimeout(() => {
+					arkitoButton.classList.add("is-yawning");
+					arkitoYawnTimer = setTimeout(() => {
+						arkitoButton.classList.remove("is-yawning");
+						scheduleArkitoYawn();
+					}, 1800);
+				}, 10000);
+			};
+
+			if (arkitoButton) {
+				scheduleArkitoYawn();
+				document.addEventListener("pointermove", (event) => {
+					if (event.pointerType === "touch") return;
+
+					scheduleArkitoYawn();
+					if (reduceMotion.matches) return;
+
+					const bounds = arkitoButton.getBoundingClientRect();
+					const centerX = bounds.left + bounds.width / 2;
+					const centerY = bounds.top + bounds.height / 2;
+					const gazeX = Math.max(
+						-1,
+						Math.min(1, (event.clientX - centerX) / 220),
+					);
+					const gazeY = Math.max(
+						-1,
+						Math.min(1, (event.clientY - centerY) / 180),
+					);
+					arkitoPupils.forEach((pupil) => {
+						pupil.setAttribute(
+							"cx",
+							`${Number(pupil.dataset.centerX) + gazeX * 5}`,
+						);
+						pupil.setAttribute(
+							"cy",
+							`${Number(pupil.dataset.centerY) + gazeY * 3}`,
+						);
+					});
+				});
+
+				document.addEventListener("pointerleave", resetArkitoGaze);
+				window.addEventListener("blur", resetArkitoGaze);
+			}
 
 			// Intersection Observer para animaciones fade-up
 			const observer = new IntersectionObserver(
